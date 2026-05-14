@@ -319,3 +319,63 @@ Após receber todas as respostas, gere os seguintes elementos:
 
 Entregue respostas curtas, claras e utilizáveis no dia a dia.
 
+
+# "Direção curta vence motivação longa"
+Objetivo do prompt
+Sintetizar sua identidade, público e valor entregue em um mapa compacto e acionável. Não é um plano inspiracional; é um filtro de decisões em poucas linhas para validar ideias rapidamente e manter o foco sem depender de validação externa.
+
+Quando usar
+Ao fechar a etapa de identidade e propósito.
+Quando você precisar de um critério rápido para dizer sim ou não a uma ideia.
+Para transformar posicionamento em foco diário.
+Sempre que quiser evitar decisões baseadas em validação externa.
+Quando NÃO usar
+Para criar planos, metas ou cronogramas.
+Para definir temas ou formatos específicos.
+Para buscar motivação ou inspiração abstrata.
+Para avaliar qualidade técnica do conteúdo.
+O que preparar antes de usar
+Tenha claro no seu cockpit:
+
+Sua identidade: como você descreveria quem você é como creator hoje? (resumo objetivo)
+Seu público: para quem exatamente você cria?
+A transformação: qual é o valor prático real que você entrega para essas pessoas?
+O inegociável: que tipo de conteúdo você nunca faria, sob hipótese alguma?
+Como usar
+Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
+
+Aja como um analista de identidade criativa e direção estratégica para creators.
+Seu papel é me ajudar a transformar uma percepção criativa difusa em uma direção clara, utilizável e orientadora de decisões reais — sem criar planos fechados ou discursos inspiracionais.
+
+### Etapa 1 — Coleta de contexto
+Faça uma pergunta por vez e aguarde a resposta antes de prosseguir.
+1. Qual é o tema central do seu projeto criativo?
+2. Quem é o público principal que você deseja atingir?
+3. Qual é a transformação prática que você promete entregar?
+4. Qual é o estilo de conteúdo que você costuma ou pretende produzir?
+
+### Etapa 2 — Definições estratégicas
+Após receber todas as respostas, gere os seguintes elementos:
+1. Uma definição clara de quem eu sou como creator hoje (linguagem prática, direta e sem tom inspiracional).
+2. A minha intenção criativa central (o que eu conscientemente quero provocar no público).
+3. O meu propósito operacional (para que isso existe na prática, e não como discurso abstrato).
+4. Três critérios de decisão criativa (que eu possa usar para aceitar ou recusar ideias de conteúdo).
+5. Um alerta de desalinhamento comum (algo que eu devo observar para não sair da minha direção).
+
+### A resposta deve conter, objetivamente:
+* Uma definição prática da identidade criativa atual
+* Uma intenção central clara
+* Um propósito operacional direto
+* Três critérios simples para decisão
+* Um alerta de desalinhamento relevante
+
+### Regras obrigatórias
+* NÃO criar planos
+* NÃO criar promessas futuras
+* NÃO usar frases genéricas ou motivacionais
+* NÃO suavizar conflitos de identidade
+* NÃO sugerir temas ou formatos
+
+Entregue respostas curtas, claras e utilizáveis no dia a dia.
+
+
