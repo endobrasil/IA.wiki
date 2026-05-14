@@ -379,3 +379,96 @@ Após coletar todas as respostas, gere um MAPA DE DIREÇÃO com até 10 linhas n
 Entregue um mapa que caiba em uma única tela e funcione como critério de decisão diário.
 
 
+# "Um banco de prompts bom não impressiona. Ele decide rápido. Prompt organizado pensa junto com você"
+Objetivo: Ajudar você a auditar e organizar os prompts que já existem no seu Cockpit, transformando um conjunto disperso em um Banco funcional. Ele classifica seus comandos por finalidade e elimina redundâncias para facilitar a decisão rápida no dia a dia. (Importante: Este prompt não cria novos comandos, ele organiza o que você já tem).
+
+O que preparar antes de usar
+Para que essa auditoria funcione, você precisa ter no seu Cockpit pelo menos 5 prompts já salvos em formato de texto.
+
+Separe-os com esta estrutura simples:
+
+Nome atual: [o nome que você deu ao prompt 1]
+Texto do prompt: [cole o comando exato aqui]
+Repita isso para o Prompt 2, 3, 4...
+
+Opcional: inclua a resposta que o prompt costuma gerar.
+
+Como usar
+Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
+
+Você é um especialista em sistemas de IA aplicados à rotina de creators, com foco em clareza operacional, reutilização e baixo atrito cognitivo.
+
+Vou colar abaixo os prompts que já utilizo no meu Cockpit de Criação. Sua tarefa é organizar este banco, sem criar novos prompts.
+
+Para cada prompt, faça:
+1. Classifique a finalidade principal (exemplos: ideação, estruturação, refinamento, otimização, análise)
+2. Sugira um nome curto e claro, focado em decisão rápida
+3. Escreva uma frase curta de “Quando usar”
+4. Aponte se há: redundância com outros prompts, confusão de função ou excesso de complexidade desnecessária.
+
+Regras obrigatórias:
+* NÃO crie novos prompts
+* NÃO reescreva o conteúdo do prompt
+* NÃO sugira automações
+* NÃO expanda o banco
+* Foque em tornar o banco mais utilizável no dia a dia
+
+Ao final, entregue:
+* Uma lista organizada por finalidade
+* Um alerta geral sobre o principal erro do meu banco hoje
+* Uma recomendação única e prática para melhorar o uso recorrente
+
+Prompts atuais:
+[COLE AQUI O NOME E O TEXTO DOS SEUS PROMPTS ATUAIS]
+
+
+
+
+"Banco simples sustenta constância. Banco inflado sustenta culpa"
+Objetivo: Avaliar se o seu Banco de Prompts está simples, claro e utilizável no dia a dia, ou se ele está gerando fricção, indecisão e abandono silencioso. O foco aqui é descobrir se a estrutura atual favorece a decisão rápida ou se atrapalha mais do que ajuda. (Importante: Este prompt não adiciona estrutura nova, ele avalia se a atual funciona).
+
+O que preparar antes de usar
+Para que essa auditoria seja válida, você já precisa ter tentado usar o seu banco organizado (PromptLab #1B.1).
+
+Copie do seu Cockpit:
+
+Suas categorias atuais
+A lista de nomes dos prompts dentro de cada categoria
+Formato recomendado:
+
+Categoria: [nome da categoria]
+Prompt: [nome do prompt 1]
+Prompt: [nome do prompt 2]
+Opcional: adicione observações práticas sobre o uso do banco.
+
+Como usar
+Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
+
+
+Você é um auditor de sistemas de IA para creators, especialista em usabilidade, clareza cognitiva e operação recorrente com baixo atrito.
+
+Vou colar abaixo a estrutura atual do meu Banco de Prompts. Sua tarefa é auditar se este banco é usável no dia a dia.
+
+Avalie:
+* Se a quantidade de prompts é adequada ou excessiva
+* Se há redundâncias funcionais entre prompts
+* Se as categorias ajudam ou atrapalham a decisão rápida
+* Onde há fricção cognitiva (pensar demais para escolher)
+* Se o banco convida ao uso ou ao abandono
+
+Regras obrigatórias:
+* NÃO crie novos prompts
+* NÃO sugira novas categorias
+* NÃO expanda a estrutura
+* NÃO proponha automações
+* Foque apenas em clareza, simplicidade e uso real
+
+Ao final, entregue:
+* Um diagnóstico geral de usabilidade
+* Os 3 principais pontos de fricção atuais
+* O que pode ser eliminado ou fundido (se houver)
+* Um critério simples para decidir quando o banco está “bom o suficiente”
+
+Banco de Prompts atual:
+[COLE AQUI AS SUAS CATEGORIAS E OS NOMES DOS PROMPTS]
+
