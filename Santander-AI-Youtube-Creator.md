@@ -259,3 +259,28 @@ Após receber todas as respostas, gere os seguintes elementos:
 * NÃO sugerir temas ou formatos
 
 Entregue respostas curtas, claras e utilizáveis no dia a dia.
+
+
+# "IA acelera processos. Autoria constrói confiança"
+Objetivo do prompt
+Definir limites claros e conscientes para o uso de IA na criação de conteúdo, garantindo que você preserve sua voz, identidade e autoria percebida, e evitando a armadilha da automação excessiva.
+
+Quando usar
+Ao decidir onde a IA pode entrar no seu processo criativo.
+Quando você sente risco de perder sua identidade na criação.
+Antes de formalizar regras de governança para o uso de IA.
+Sempre que quiser separar o que é criação sua do que pode ser co-criação.
+Quando NÃO usar
+Para pedir ferramentas ou fluxos técnicos.
+Para criar planos de conteúdo ou estratégias de execução.
+Para validar a qualidade do conteúdo final.
+Para transformar a IA em responsável pela autoria.
+O que preparar antes de usar
+Tenha claro no seu cockpit:
+
+Tipo de conteúdo: qual é o seu foco principal? (ex: educacional, análise, storytelling, tutorial)
+Uso atual de IA: onde você já pensa em usar IA hoje no seu processo? (ex: gerar ideias, criar estrutura, revisão, títulos, edição)
+Ponto de receio: em quais partes do processo você tem medo de perder sua identidade? (ex: narrativa, opinião, tom de voz, exemplos pessoais)
+Percepção da audiência: como você quer que seu público perceba sua autoria? (ex: especialista, humano, direto, reflexivo)
+Como usar
+Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
