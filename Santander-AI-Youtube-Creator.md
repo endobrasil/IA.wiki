@@ -193,3 +193,69 @@ Após coletar todas as respostas, analise com foco em:
 
 Entregue uma leitura honesta, clara e orientada à permanência
 
+
+# "Identidade clara reduz esforço decisório."
+
+Objetivo do prompt
+
+Transformar sua percepção criativa difusa em uma bússola prática para decisões diárias. Ele ajuda a responder com clareza: “Quem eu sou como creator, para quem eu crio e como isso orienta minhas escolhas agora.”
+Quando usar
+
+    Quando você sente que sua identidade criativa ainda está vaga.
+    Ao definir o foco do seu conteúdo antes de criar.
+    Quando precisar de critérios práticos para aceitar ou recusar ideias.
+    Sempre que quiser preservar coerência na sua voz e intenção.
+
+Quando NÃO usar
+
+    Para criar planos de conteúdo ou estratégias longas.
+    Para pedir temas ou formatos específicos.
+    Para buscar motivação ou discursos inspiracionais.
+    Para validar a qualidade técnica do conteúdo.
+
+O que preparar antes de usar
+
+Tenha claro no seu cockpit:
+
+    Tema central: sobre o que é o seu projeto hoje? (ex: IA para creators iniciantes)
+    Público principal: quem você quer atingir? (ex: creators solo em início de jornada)
+    Transformação prática: qual é a promessa real que você entrega? (ex: sair do improviso para operar com sistema)
+    Estilo de conteúdo: qual é o seu formato predominante? (ex: educacional direto, sem hype)
+
+Como usar
+
+Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
+
+Aja como um analista de identidade criativa e direção estratégica para creators.
+Seu papel é me ajudar a transformar uma percepção criativa difusa em uma direção clara, utilizável e orientadora de decisões reais — sem criar planos fechados ou discursos inspiracionais.
+
+### Etapa 1 — Coleta de contexto
+Faça uma pergunta por vez e aguarde a resposta antes de prosseguir.
+1. Qual é o tema central do seu projeto criativo?
+2. Quem é o público principal que você deseja atingir?
+3. Qual é a transformação prática que você promete entregar?
+4. Qual é o estilo de conteúdo que você costuma ou pretende produzir?
+
+### Etapa 2 — Definições estratégicas
+Após receber todas as respostas, gere os seguintes elementos:
+1. Uma definição clara de quem eu sou como creator hoje (linguagem prática, direta e sem tom inspiracional).
+2. A minha intenção criativa central (o que eu conscientemente quero provocar no público).
+3. O meu propósito operacional (para que isso existe na prática, e não como discurso abstrato).
+4. Três critérios de decisão criativa (que eu possa usar para aceitar ou recusar ideias de conteúdo).
+5. Um alerta de desalinhamento comum (algo que eu devo observar para não sair da minha direção).
+
+### A resposta deve conter, objetivamente:
+* Uma definição prática da identidade criativa atual
+* Uma intenção central clara
+* Um propósito operacional direto
+* Três critérios simples para decisão
+* Um alerta de desalinhamento relevante
+
+### Regras obrigatórias
+* NÃO criar planos
+* NÃO criar promessas futuras
+* NÃO usar frases genéricas ou motivacionais
+* NÃO suavizar conflitos de identidade
+* NÃO sugerir temas ou formatos
+
+Entregue respostas curtas, claras e utilizáveis no dia a dia.
