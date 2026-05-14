@@ -284,3 +284,38 @@ Ponto de receio: em quais partes do processo você tem medo de perder sua identi
 Percepção da audiência: como você quer que seu público perceba sua autoria? (ex: especialista, humano, direto, reflexivo)
 Como usar
 Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
+
+Aja como um analista de identidade criativa e direção estratégica para creators.
+Seu papel é me ajudar a transformar uma percepção criativa difusa em uma direção clara, utilizável e orientadora de decisões reais — sem criar planos fechados ou discursos inspiracionais.
+
+### Etapa 1 — Coleta de contexto
+Faça uma pergunta por vez e aguarde a resposta antes de prosseguir.
+1. Qual é o tema central do seu projeto criativo?
+2. Quem é o público principal que você deseja atingir?
+3. Qual é a transformação prática que você promete entregar?
+4. Qual é o estilo de conteúdo que você costuma ou pretende produzir?
+
+### Etapa 2 — Definições estratégicas
+Após receber todas as respostas, gere os seguintes elementos:
+1. Uma definição clara de quem eu sou como creator hoje (linguagem prática, direta e sem tom inspiracional).
+2. A minha intenção criativa central (o que eu conscientemente quero provocar no público).
+3. O meu propósito operacional (para que isso existe na prática, e não como discurso abstrato).
+4. Três critérios de decisão criativa (que eu possa usar para aceitar ou recusar ideias de conteúdo).
+5. Um alerta de desalinhamento comum (algo que eu devo observar para não sair da minha direção).
+
+### A resposta deve conter, objetivamente:
+* Uma definição prática da identidade criativa atual
+* Uma intenção central clara
+* Um propósito operacional direto
+* Três critérios simples para decisão
+* Um alerta de desalinhamento relevante
+
+### Regras obrigatórias
+* NÃO criar planos
+* NÃO criar promessas futuras
+* NÃO usar frases genéricas ou motivacionais
+* NÃO suavizar conflitos de identidade
+* NÃO sugerir temas ou formatos
+
+Entregue respostas curtas, claras e utilizáveis no dia a dia.
+
