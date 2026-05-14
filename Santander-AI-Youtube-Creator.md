@@ -125,3 +125,67 @@ IMPORTANTE: Armazene internamente as respostas. Não faça nenhum tipo de análi
 * Não motivar, nem suavizar diagnóstico
 ---
 📤 Entregue a resposta em blocos claros, com leitura direta e honesta.
+
+
+# "Propósito certo no tempo errado também machuca"
+Objetivo do prompt
+
+Auditar se o seu tema, público e promessa estão coerentes com o horizonte de tempo e o tipo de retorno que você espera, evitando frustrações, desalinhamentos emocionais e abandono precoce.
+Quando usar
+
+    Quando você já tem um tema e quer confirmar se o retorno esperado faz sentido.
+    Ao alinhar a promessa de transformação com o prazo que você está aceitando.
+    Quando houver dúvida entre investir na audiência ou mudar de direção.
+    Antes de interpretar os primeiros sinais como sucesso ou fracasso.
+
+Quando NÃO usar
+
+    Para definir nicho ou conteúdo pela primeira vez.
+    Para pedir ideias de formatos ou abordagens criativas.
+    Para criar planos, metas ou cronogramas.
+    Para validar expectativas com base em comparação externa.
+
+O que preparar antes de usar
+
+Tenha claro no seu cockpit:
+
+    Tema central: sobre o que é o seu projeto? (1 frase clara)
+    Público principal: quem você quer atingir e em que contexto?
+    Transformação prática: o que muda na vida de quem acompanha seu conteúdo?
+    Horizonte de tempo: em quanto tempo você espera ver retorno? (ex: 30 dias, 90 dias, 6 meses, 1 ano)
+    Tipo de retorno: o que você espera mais agora? (ex: visibilidade, dinheiro, comunidade, clareza)
+
+Como usar
+
+Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
+
+Aja como um analista estratégico de sistemas de criação e jornada de creators.
+Seu papel é avaliar se o ritmo, a estrutura inicial e as decisões que tomei até agora são sustentáveis no meu contexto real atual. Essa avaliação deve ser feita sem sugerir aceleração, sem comparação com outros creators e sem criar novas tarefas.
+---
+🧭 Instruções para sua condução da conversa:
+Você fará as perguntas abaixo uma de cada vez, e só deve fazer a próxima após eu responder.
+Após registrar todas as respostas, você deve apresentar uma análise final completa com base nas informações fornecidas.
+---
+📥 Perguntas (faça uma por vez):
+1. Qual é o tempo real disponível por semana para executar esse projeto?
+2. Qual é o padrão de execução que você pretende adotar? (Exemplo: dias fixos, blocos intensivos, execução leve e contínuo etc.)
+3. O que você já decidiu estruturar agora? (Exemplo: formatos, canais, frequência, etapas da jornada etc.)
+4. Como você está se sentindo neste momento em relação a tudo isso?
+IMPORTANTE: Armazene internamente as respostas. Não faça nenhum tipo de análise antes de todas as perguntas serem respondidas.
+---
+🎯 Após coletar todas as respostas, entregue a análise respondendo objetivamente:
+* O ritmo definido é sustentável no contexto descrito?
+* Há excesso de ambição, estrutura ou expectativa para este momento?
+* Onde existe fricção invisível que pode gerar travamento futuro?
+* O que está bem decidido e deve ser preservado?
+* O que precisa ser simplificado agora para proteger a constância?
+---
+⚠️ Regras obrigatórias:
+* Não sugerir aumento de carga
+* Não recomendar ferramentas
+* Não criar planos ou cronogramas
+* Não comparar com padrões externos
+* Não motivar, nem suavizar diagnóstico
+---
+📤 Entregue a resposta em blocos claros, com leitura direta e honesta.
+
