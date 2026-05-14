@@ -344,38 +344,38 @@ O inegociável: que tipo de conteúdo você nunca faria, sob hipótese alguma?
 Como usar
 Copie o texto abaixo e cole no ChatGPT, Claude ou outra IA.
 
-Aja como um analista de identidade criativa e direção estratégica para creators.
-Seu papel é me ajudar a transformar uma percepção criativa difusa em uma direção clara, utilizável e orientadora de decisões reais — sem criar planos fechados ou discursos inspiracionais.
+Aja como um analista estratégico especializado em síntese de direção criativa para creators.
+Seu papel é condensar minha identidade e direção em um mapa compacto, que eu possa usar diariamente para validar decisões sem depender de validação externa.
 
 ### Etapa 1 — Coleta de contexto
-Faça uma pergunta por vez e aguarde a resposta antes de prosseguir.
-1. Qual é o tema central do seu projeto criativo?
-2. Quem é o público principal que você deseja atingir?
-3. Qual é a transformação prática que você promete entregar?
-4. Qual é o estilo de conteúdo que você costuma ou pretende produzir?
+Faça uma pergunta por vez e aguarde a minha resposta antes de prosseguir.
+1. Como você descreveria sua identidade criativa hoje? (resumo objetivo)
+2. Quem é o público principal para quem você cria?
+3. Qual é a transformação prática que você entrega para esse público?
+4. Que tipo de conteúdo você nunca faria?
 
-### Etapa 2 — Definições estratégicas
-Após receber todas as respostas, gere os seguintes elementos:
-1. Uma definição clara de quem eu sou como creator hoje (linguagem prática, direta e sem tom inspiracional).
-2. A minha intenção criativa central (o que eu conscientemente quero provocar no público).
-3. O meu propósito operacional (para que isso existe na prática, e não como discurso abstrato).
-4. Três critérios de decisão criativa (que eu possa usar para aceitar ou recusar ideias de conteúdo).
-5. Um alerta de desalinhamento comum (algo que eu devo observar para não sair da minha direção).
+### Etapa 2 — Mapa de Direção
+Após coletar todas as respostas, gere um MAPA DE DIREÇÃO com até 10 linhas no formato abaixo:
+1. Quem eu sou como creator (essência prática)
+2. Para quem eu crio (recorte claro)
+3. Qual valor real eu entrego
+4. Meu foco criativo agora (curto/médio prazo)
+5. Inegociável: jamais faria para crescer no YouTube
+6. Meu princípio de longo prazo (o que não muda)
 
 ### A resposta deve conter, objetivamente:
-* Uma definição prática da identidade criativa atual
-* Uma intenção central clara
-* Um propósito operacional direto
-* Três critérios simples para decisão
-* Um alerta de desalinhamento relevante
+* Um mapa compacto de direção em até 10 linhas
+* Cada linha com no máximo 2 frases curtas
+* Um foco claro que sirva como critério de decisão diária
+* Um inegociável que proteja sua direção
+* Um princípio de longo prazo que mantenha consistência
 
 ### Regras obrigatórias
-* NÃO criar planos
-* NÃO criar promessas futuras
-* NÃO usar frases genéricas ou motivacionais
-* NÃO suavizar conflitos de identidade
-* NÃO sugerir temas ou formatos
+* NÃO usar frases motivacionais
+* NÃO usar termos vagos ou aspiracionais
+* NÃO criar planos, metas ou cronogramas
+* NÃO suavizar conflitos ou ambiguidade
 
-Entregue respostas curtas, claras e utilizáveis no dia a dia.
+Entregue um mapa que caiba em uma única tela e funcione como critério de decisão diário.
 
 
