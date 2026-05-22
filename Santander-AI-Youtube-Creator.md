@@ -1630,3 +1630,352 @@ Se o texto ficar genérico demais, significa que as bases estratégicas que voc�
 
 Próximo Passo
 Registre esses padrões e limites no seu Cockpit.
+
+# Desafio Criativo — DNA Criativo IA em Ação
+O que você vai fazer
+
+Neste desafio, você vai consolidar o DNA Estratégico do seu canal.
+
+Você não vai inventar nada novo. Você vai organizar, validar e tornar explícito o que já foi construído ao longo do Curso 1 do Módulo 2.
+O foco
+
+    Não é criatividade
+    Não é performance
+    Não é estética
+
+    O foco é coerência estratégica.
+
+Resultado esperado
+
+Ao final, você terá um DNA Criativo IA documentado no Cockpit, pronto para sustentar:
+
+    planejamento
+    produção
+    escala nos próximos módulos
+
+Como o desafio funciona
+
+O desafio é dividido em etapas sequenciais, conduzidas como se o LLM estivesse conversando com você.
+
+Cada passo entrega, de forma objetiva:
+
+    uma instrução clara
+    um prompt curto e direcionado
+    uma ação prática no Cockpit
+    um avanço consciente para o próximo passo
+
+Atenção durante o processo
+
+    Use um único chat no LLM do início ao fim, mantendo o contexto ativo.
+    Quando concluir cada passo, volte para a plataforma e clique em PRÓXIMO para avançar.
+# Passo 1/6 — Iniciar o Contexto Estratégico do Módulo 2
+O que você vai fazer neste passo
+
+Você vai informar ao LLM que este chat será usado exclusivamente para consolidar sua estratégia criativa.
+
+    Nada de criar conteúdo
+    Nada de planejar calendário
+
+    Aqui você prepara o campo estratégico.
+
+Instrução
+
+    Abra um único chat no LLM de sua preferência (ChatGPT, Gemini, Copilot ou Claude).
+    Use apenas esse chat até o final do desafio.
+    Copie e cole o prompt abaixo.
+
+Prompt — Contexto Estratégico do Creator
+
+(copiar e colar)
+
+text
+
+Você será meu assistente durante todo o desafio de consolidação do meu DNA Criativo IA.
+
+
+
+Este chat será usado até o final.
+
+Não gere ideias novas.
+
+Não antecipe próximos módulos.
+
+Não proponha formatos, calendário ou copy.
+
+
+
+Considere que já concluí:
+
+- Persona IA 2.0
+
+- Matriz de Decisão do Creator
+
+- Sistema de Conteúdo por intenção
+
+- Arquétipo de Conteúdo (provisório)
+
+
+
+Seu papel é ajudar a organizar, validar e auditar coerência estratégica.
+
+
+
+Ao final desta mensagem, responda apenas:
+
+"Contexto estratégico registrado. Pronto para o próximo passo."
+
+Depois de executar
+
+    Volte para a plataforma
+    Clique em PRÓXIMO
+
+    Sem contexto claro, toda estratégia vira ruído.
+
+#Passo 2/6 — Consolidar a Persona IA 2.0
+O que você vai fazer neste passo
+
+Você vai organizar a Persona IA 2.0 no Cockpit, sem recriar persona.
+
+    O objetivo aqui é utilidade, não perfeição.
+
+Instrução
+
+    Use o mesmo chat iniciado no Passo 1.
+    Copie e execute o prompt abaixo.
+
+Prompt — Consolidação da Persona IA 2.0
+
+(copiar e colar)
+
+text
+
+Com base na Persona IA 2.0 já construída anteriormente,
+
+organize as informações abaixo em um formato claro e utilizável,
+
+sem criar novos dados.
+
+
+
+Entregue em 4 blocos curtos:
+
+- Situação de consumo
+
+- Dor principal em contexto
+
+- Linguagem e ritmo
+
+- Motivo real para permanecer assistindo
+
+
+
+Não crie persona nova.
+
+Não refine estilo.
+
+Apenas organize o que já existe.
+
+Ação no Cockpit
+
+    Acesse: Cockpit → Identidade do Canal
+    Registre a Persona IA 2.0 em formato simples e legível.
+    Clique em PRÓXIMO.
+
+# Passo 3/6 — Documentar a Matriz de Decisão do Creator
+O que você vai fazer neste passo
+
+Você vai tornar explícita a sua Matriz de Decisão do Creator, sem tentar “acertar”.
+
+    Este passo é sobre clareza interna, não validação externa.
+
+Prompt — Matriz de Decisão do Creator
+
+(copiar e colar)
+
+text
+
+Organize minha Matriz de Decisão do Creator em quatro blocos claros:
+
+- Cliente
+
+- Oferta
+
+- Diferenciação
+
+- Engajamento
+
+
+
+Use frases simples.
+
+Não escreva copy.
+
+Não prometa resultados.
+
+Não sugira monetização.
+
+
+
+Objetivo: tornar decisões explícitas, não bonitas.
+
+Ação no Cockpit
+
+    Registre a matriz em uma única página.
+    Não publique.
+    Não refine.
+    Clique em PRÓXIMO.
+
+# Passo 4/6 — Organizar o Sistema de Conteúdo por Intenção
+O que você vai fazer neste passo
+
+Você vai organizar a lógica do seu conteúdo, não criar novos temas, ideias ou formatos.
+
+Aqui o objetivo é tornar explícita a função estratégica do seu conteúdo ao longo da jornada do público.
+
+    Você não está planejando produção. Você está definindo intenção.
+
+Prompt — Sistema de Conteúdo por Intenção (TOFU, MOFU e BOFU)
+
+(copiar e colar)
+
+text
+
+Com base no que já foi definido anteriormente,
+
+organize meu sistema de conteúdo em três camadas:
+
+- TOFU — função principal
+
+- MOFU — função principal
+
+- BOFU — função principal
+
+
+
+Para cada camada, descreva:
+
+- objetivo estratégico
+
+- tipo de relação construída com o público
+
+
+
+Não gere ideias.
+
+Não crie calendário.
+
+Não sugira formatos ou frequência.
+
+
+
+Objetivo: tornar clara a função de cada camada, não planejar execução.
+
+Ação no Cockpit
+
+    Registre o sistema como referência estratégica, não como plano de conteúdo.
+    Não transforme em calendário.
+    Não refine.
+    Clique em PRÓXIMO.
+
+# Passo 5/6 — Consolidar Arquétipo e Assinatura Simbólica
+O que você vai fazer neste passo
+
+Você vai consolidar sua assinatura simbólica inicial, sem fechar identidade, estilo ou personagem.
+
+    Aqui você não cria estética. Você define padrões e limites de coerência.
+
+Prompt — Arquétipo e Padrões Simbólicos
+
+(copiar e colar)
+
+text
+
+Com base exclusivamente nas informações já consolidadas anteriormente,
+
+confirme:
+
+- 1 arquétipo dominante provisório
+
+- 3 padrões de repetição simbólica
+
+- 2 limites claros de comunicação
+
+
+
+Não crie identidade visual.
+
+Não escreva storytelling.
+
+Não refine tom de voz.
+
+
+
+Objetivo: tornar explícita uma lógica simbólica utilizável, não criar expressão artística.
+
+Ação no Cockpit
+
+    Registre, de forma direta:
+        Arquétipo dominante provisório
+        Padrões de repetição simbólica
+        Limites claros de comunicação
+    Clique em PRÓXIMO.
+
+# Passo 6/6 — Auditoria Estratégica Final do Curso 1
+O que você vai fazer neste passo
+
+Agora você não constrói mais nada.
+
+Você apenas valida se tudo o que foi construído conversa entre si.
+
+    Este é um check final de coerência estratégica, antes de avançar para planejamento e produção nos próximos cursos.
+
+Prompt — Auditoria Estratégica Final do Curso 1
+
+(copiar e colar)
+
+text
+
+Faça uma auditoria estratégica do meu canal considerando exclusivamente:
+
+- Persona IA 2.0
+
+- Matriz de Decisão do Creator
+
+- Sistema de Conteúdo por intenção (TOFU, MOFU, BOFU)
+
+- Arquétipo de Conteúdo (dominante, padrões e limites)
+
+
+
+Aponte de forma objetiva:
+
+- pontos fortes claros
+
+- incoerências e tensões internas
+
+- sobreposições ou redundâncias
+
+
+
+Regras obrigatórias:
+
+- Não sugira expansão.
+
+- Não antecipe próximos módulos.
+
+- Não crie ideias, formatos ou calendário.
+
+
+
+Objetivo: validar coerência do que já existe, não melhorar com invenção.
+
+
+
+Ajuste apenas o que for estrutural.
+
+Não refatore tudo. Não crie nada novo.
+
+O que fazer após a auditoria
+
+    Copie e cole o link público do seu Cockpit (Notion) logo abaixo do resultado da auditoria.
+    Finalize o desafio.
