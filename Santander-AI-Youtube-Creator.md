@@ -1184,3 +1184,449 @@ Observações importantes
 Apenas links padrão do Notion (notion.so) são aceitos para validação.
 Links de páginas publicadas como site (notion.site) não serão aceitos.
 Siga exatamente o passo a passo acima para evitar erros no envio.
+
+
+# PromptLab #2A.1 — Leitura Sistêmica do Canal
+Este prompt existe para instalar consciência estratégica, não para gerar ação imediata.
+
+Objetivo
+Ajudar você a enxergar como o seu canal está sendo operado hoje, identificando se ele funciona como:
+
+um sistema de construção consciente
+ou uma execução reativa e improvisada
+Este prompt é um raio-x do estado atual para tornar visível o que está implícito, e não um plano de ação para correções.
+
+O que preparar antes de copiar
+Atenção: para evitar respostas genéricas, preencha as informações do seu canal com texto simples, direto e honesto.
+
+Se algo ainda não existir, escreva ainda não definido.
+
+Tenha rascunhado:
+
+Tema central: Sobre o que é o canal? (1 frase)
+Público atual: Quem você acredita estar servindo hoje? (1 frase)
+Valor entregue: O que você entrega de valor real? (1 frase)
+Formatos: Quais você usa ou pretende usar? (ex: Shorts, vídeo longo, lives)
+Frequência: Qual a sua frequência atual ou desejada?
+Objetivo principal: O que você busca para os próximos 30 a 90 dias?
+Sua maior trava: O que mais te trava hoje? (Liste de 1 a 3 pontos)
+Nota de qualidade: antes de rodar, confirme se não misturou “desejo futuro” com “realidade atual” sem avisar a IA. Quanto mais honesto você for, mais limpo sai o diagnóstico.
+
+Prompt de instrução
+Copie o texto exato da caixa abaixo, substitua a última linha com as informações que você preparou acima e cole no seu ChatGPT ou Claude.
+
+Quero que você atue como um analista estratégico de creators.
+Analise as informações abaixo sobre meu canal e avalie se estou operando como: um sistema de construção consciente, ou uma execução reativa.
+
+Sua resposta deve conter exatamente três blocos:
+
+1. Pontos de clareza estratégica
+Liste o que já está definido, consistente e ajuda o canal a evoluir.
+
+2. Pontos de improviso
+Liste o que está indefinido, confuso ou contraditório na operação atual.
+
+3. Riscos de inconsistência no médio prazo
+Liste riscos prováveis se eu continuar operando assim pelos próximos 60 a 90 dias.
+
+Regras inegociáveis:
+- Não sugira temas de vídeos.
+- Não proponha formatos novos.
+- Não recomende ferramentas.
+- Não comente sobre estética, branding ou edição.
+- Não apresente soluções ou planos de ação.
+
+Sua função é descrever o estado atual, não resolver.
+
+Informações do canal:
+[COLE AQUI A SUA DESCRIÇÃO ATUAL]
+
+Check de qualidade e próximo passo
+Como saber se deu certo? A IA deve devolver exatamente três blocos: Pontos de clareza estratégica, Pontos de improviso e Riscos no médio prazo.
+O diagnóstico deve ser frio e descritivo.
+Atenção (Sinal Vermelho)
+Se a IA tentar “resolver o seu problema”, sugerindo temas de vídeos, propondo ferramentas ou apresentando um plano de ação, o prompt falhou.
+
+O objetivo não é gerar ideias ou soluções agora.
+
+Próximo passo
+Não corrija nada imediatamente. Não encare esse diagnóstico como uma sentença ou identidade fixa. Apenas copie os pontos de atenção e registre no seu Cockpit.
+
+As correções de rota acontecerão naturalmente ao longo deste módulo.
+
+
+# Framework Base da Persona
+1) Quem é?
+Descrição simples do público-alvo. Exemplos:
+
+Iniciantes em edição de vídeo
+Mães de primeira viagem
+2) O que busca?
+O desejo principal ou a motivação central. Exemplos:
+
+Quer editar vídeos mais rápido
+Busca rotinas de sono saudáveis
+3) O que trava?
+A dor ou dificuldade recorrente que bloqueia a ação. Exemplos:
+
+Acha os softwares complexos demais
+Não tem rede de apoio e se sente exausta
+4) Por que consome YouTube?
+A intenção principal de consumo. Exemplos:
+
+Para achar tutoriais práticos
+Para se sentir acolhida e ouvir relatos reais
+5) Dados Reais (Ouro da Persona)
+Cole aqui comentários que você já recebeu, perguntas frequentes do seu público, frases que escuta no dia a dia ou gírias do seu nicho.
+
+Se estiver começando do zero absoluto e não tiver esses dados, escreva:
+
+Ainda não tenho dados reais, use inferência
+
+#PromptLab #2A.2 — Persona IA 2.0
+Aqui, persona não é personagem. É um retrato funcional de como o seu público pensa, decide e consome.
+
+Objetivo
+Evoluir a sua Persona IA inicial para um nível mais estratégico e acionável.
+
+Este prompt não vai inventar quem você deve ser ou quem é o seu público. Ele vai tornar explícito o que já está implícito na sua estratégia, mapeando:
+
+padrões de decisão
+estilo de linguagem
+motivos que fazem a audiência confiar ou abandonar um vídeo
+O que preparar antes de copiar
+Atenção: este prompt evolui o que você já tem, ele não cria nada do zero.
+
+Você precisa ter uma Persona IA inicial já registrada (mesmo que simples).
+
+Tenha em mãos:
+
+Sua Persona Atual: quem é, o que busca (desejo), o que trava (dor) e por que consome YouTube.
+Dados Reais (ouro puro): comentários já recebidos, perguntas recorrentes, gírias do nicho ou frases que escuta no dia a dia.
+Nota: se você ainda não tem audiência ou dados reais, escreva junto com a persona: "Ainda não tenho dados reais, use inferência." Isso melhora a leitura da IA sem distorcer o resultado.
+
+Quero que você atue como um analista de Persona para creators, com foco em comportamento real.
+Analise a Persona IA abaixo já existente e evolua para uma Persona IA 2.0.
+
+Objetivo:
+Tornar explícito o que já está implícito, sem reinventar minha persona.
+
+Regras obrigatórias:
+- Não crie uma nova persona.
+- Não mude o público principal.
+- Não sugira temas, títulos, roteiros ou calendário.
+- Não recomende ferramentas.
+- Trabalhe apenas com o que foi fornecido e com inferências claras, quando necessário.
+
+Sua resposta deve conter exatamente estes 4 blocos:
+
+1. Comportamento real de consumo
+(Quando consome, como decide o que assistir, o que mantém a atenção)
+
+2. Travas emocionais e cognitivas
+(Medos, inseguranças, crenças e confusões comuns)
+
+3. Linguagem natural e expressões recorrentes
+(Termos, frases, estilo de linguagem e tom predominante)
+
+4. Padrões de decisão e abandono
+(Por que clica, por que abandona, o que gera confiança ou rejeição)
+
+Persona IA atual:
+[COLE AQUI A SUA PERSONA E OS DADOS REAIS OU INFERÊNCIAS]
+Check de qualidade e próximo passo
+Como saber se deu certo? A IA deve devolver exatamente os 4 blocos solicitados, aprofundando a psicologia e o comportamento do público que você já havia definido.
+Não invente um público novo.
+Atenção (Sinal Vermelho)
+Se a IA mudar o seu nicho, criar uma persona completamente diferente da original ou começar a sugerir temas de vídeos, o prompt falhou.
+
+O objetivo aqui é leitura de público, não ideação de conteúdo.
+
+Próximo passo
+Não ajuste o seu conteúdo imediatamente. Não tente agradar a todos os padrões descritos de uma vez. Apenas registre esses insights no seu Cockpit.
+
+Esta "Persona IA 2.0" será a base para os próximos módulos, quando formos definir o seu Sistema de Conteúdo (TOFU, MOFU, BOFU) e a sua diferenciação.
+
+
+# PromptLab #2A.3 — Validação da Matriz de Decisão do Creator
+Quando os quatro elementos conversam, o canal ganha clareza. Quando apontam para lados diferentes, o canal vira ruído.
+
+Objetivo
+Validar a coerência estratégica do seu canal.
+
+Este prompt avalia se os quatro pilares da sua estratégia — Cliente, Oferta, Diferenciação e Engajamento — estão se reforçando mutuamente ou se estão se anulando.
+
+Ele não cria soluções nem redefine o seu posicionamento. Ele apenas torna visíveis tensões e fragilidades que você ainda não está vendo.
+
+O que preparar antes de copiar
+Atenção: você precisa ter a sua Persona IA 2.0 em mãos e preencher os quatro elementos abaixo com frases curtas e diretas.
+
+Esqueça o “marquetês” ou a tentativa de parecer profissional demais. Pense em decisão prática.
+
+Cliente: Quem é a pessoa real que você quer que fique, aprenda e volte? (Use a linguagem comportamental da Persona IA 2.0)
+Oferta: Qual valor concreto o seu canal entrega de forma repetível? (Não é um produto; é o efeito percebido depois de consumir seu conteúdo)
+Diferenciação: Qual ângulo ou lógica faz seu canal ser reconhecível? (Não é identidade visual; é a sua leitura própria do problema)
+Engajamento: Que tipo de vínculo você está construindo e por qual mecanismo? (Ex: comentários direcionados, séries. Não é apenas “pedir like”)
+Prompt de instrução
+Copie o texto exato da caixa abaixo, substitua os colchetes com os seus dados e cole no seu ChatGPT ou Claude.
+
+Avalie a coerência estratégica entre os quatro elementos abaixo da minha Matriz de Decisão do Creator.
+Quero uma leitura objetiva, sem criar ideias e sem sugerir temas.
+
+Aponte:
+1. Alinhamentos fortes, o que se reforça
+2. Tensões internas, o que se contradiz
+3. Decisões que enfraquecem o posicionamento, o que gera ruído
+4. Até 3 alertas de risco se eu mantiver a matriz como está no médio prazo
+
+Regras obrigatórias:
+- Não sugira mudanças criativas.
+- Não proponha formatos, temas, títulos ou roteiros.
+- Não invente nenhum elemento que eu não tenha escrito.
+- Se algum campo estiver genérico, diga exatamente qual campo está genérico e por quê.
+
+Matriz de Decisão do Creator (preenchida por mim):
+- Cliente: [cole aqui em 1 a 3 frases]
+- Oferta: [cole aqui em 1 a 3 frases]
+- Diferenciação: [cole aqui em 1 a 3 frases]
+- Engajamento: [cole aqui em 1 a 3 frases]
+
+Contexto opcional (se ajudar):
+- Tema do canal: [seu tema]
+- O que eu quero evitar: [o que não quer fazer]
+- Público atual (se já existir): [seu público hoje]
+- Objetivo dos próximos 90 dias: [seu objetivo]
+
+Check de qualidade e próximo passo
+Como saber se deu certo? A IA deve te dar um diagnóstico frio e direto sobre a saúde da sua matriz, apontando exatamente onde as suas decisões estão em conflito (por exemplo: uma oferta que não resolve a dor do cliente descrito).
+Atenção (Sinal Vermelho)
+Se a IA começar a te dar ideias de vídeos, sugerir mudanças criativas ou tentar “consertar” o seu posicionamento, ela quebrou a regra.
+
+A IA aqui serve apenas para apontar o problema, não para dar a solução.
+
+Próximo passo
+Não publique nada ainda. Não tente consertar tudo imediatamente. Apenas copie os alertas gerados e registre no seu Cockpit.
+
+
+# PromptLab #2A.4 — Diagnóstico do Sistema TOFU, MOFU e BOFU
+
+A clareza de intenção vem antes da execução. Este prompt não melhora conteúdo, ele mostra se o seu sistema está claro ou confuso.
+
+Objetivo
+Auditar a intenção estratégica do seu conteúdo.
+
+Este prompt ajuda a identificar se o que você posta está organizado por função na jornada do público:
+
+atrair (TOFU)
+aprofundar (MOFU)
+decidir (BOFU)
+Ou se é apenas fruto de impulso criativo.
+
+O foco é tornar visíveis os desequilíbrios e os riscos de atrair a audiência errada.
+
+O que preparar antes de copiar
+Atenção: para a IA não classificar seus conteúdos apenas por assunto, você precisa dar a ela a base estratégica que construímos até aqui.
+
+Tenha em mãos:
+
+Sua Base: Persona IA 2.0 (resumo)
+Sua Matriz de Decisão: Cliente, Oferta, Diferenciação, Engajamento
+Seus Conteúdos: 10 a 20 itens (vídeos já publicados ou ideias futuras)
+Use o formato exato abaixo:
+
+Conteúdo 1: [título ou link] | Entrega em 1 frase: [...]
+Conteúdo 2: [título ou link] | Entrega em 1 frase: [...]
+Prompt de instrução
+Copie o texto exato da caixa abaixo, preencha as informações solicitadas no final e cole no seu ChatGPT ou Claude.
+
+Você é um analista estratégico de conteúdo para creators.
+Vou colar abaixo uma lista de conteúdos atuais do meu canal ou ideias já anotadas.
+Sua função é diagnosticar a intenção principal do meu sistema de conteúdo, não gerar ideias e não sugerir melhorias agora.
+
+Classifique cada item em apenas UMA categoria, com base na intenção dominante:
+- Descoberta (TOFU): atrai novos, simplifica, contextualiza, gera primeiro clique
+- Aprofundamento (MOFU): constrói confiança, ensina com mais detalhe, cria vínculo
+- Decisão (BOFU): ajuda a escolher, aplicar, assumir compromisso ou próximo passo
+
+Depois da classificação, aponte:
+1. Excessos, o que está sobrando e pode gerar saturação
+2. Ausências, o que está faltando e travando o sistema
+3. Riscos de confusão de intenção, conteúdos que prometem uma coisa e entregam outra
+4. Riscos de desalinhamento com minha persona e proposta, se houver
+
+Regras obrigatórias:
+- Não gere ideias novas.
+- Não sugira temas, formatos ou calendário.
+- Não recomende ferramentas.
+- Não tente corrigir o sistema.
+Apenas diagnóstico estratégico e alertas.
+
+Contexto obrigatório (bases já definidas):
+- Persona IA 2.0 (resumo em até 3 linhas): [COLE AQUI]
+- Matriz de Decisão do Creator (resumo curto):
+  - Cliente: [COLE AQUI]
+  - Oferta: [COLE AQUI]
+  - Diferenciação: [COLE AQUI]
+  - Engajamento: [COLE AQUI]
+
+Conteúdos analisados (10 a 20 itens):
+[COLE AQUI NO FORMATO RECOMENDADO]
+
+Check de qualidade e próximo passo
+Como saber se deu certo? A IA deve devolver uma lista ou tabela classificando cada conteúdo e uma leitura clara sobre o equilíbrio (ou desequilíbrio) do seu sistema.
+A resposta deve trazer alertas objetivos de confusão de intenção.
+Atenção (Sinal Vermelho)
+Se a resposta trouxer ideias novas de vídeos, sugestões de temas ou tentar montar um calendário para você, o prompt foi mal utilizado e o contexto foi ignorado pela IA.
+
+O objetivo é diagnóstico estratégico, não planejamento.
+
+Próximo passo
+Não planeje ainda. Não tente corrigir tudo imediatamente. Apenas registre os alertas gerados no seu Cockpit.
+
+Esse diagnóstico prepara o terreno direto para o Curso 2, onde o planejamento, a frequência e a execução vão entrar com clareza e função.
+
+# PromptLab #2A.5 — Arquetipagem de Conteúdo
+Arquétipo aqui é leitura estratégica de percepção, não expressão artística.
+
+Objetivo
+Organizar simbolicamente as decisões que você já tomou.
+
+Este prompt revela qual energia dominante sustenta o seu conteúdo, respondendo à pergunta:
+
+se o seu conteúdo fosse reconhecido por um padrão, que tipo de presença ele transmite hoje?
+Ele não cria um personagem nem define sua identidade visual ou narrativa.
+
+O que preparar antes de copiar
+Atenção: este prompt não deve ser usado no início do canal. Se a sua base estiver fraca, o arquétipo gerado será artificial.
+
+Antes de rodar, tenha estes itens do seu Cockpit preenchidos de forma objetiva:
+
+Persona IA 2.0: um resumo claro de quem é o seu público e como ele decide
+Matriz de Decisão: definição exata do seu Cliente, Oferta, Diferenciação e Engajamento
+Sistema de Conteúdo: descrição resumida e funcional de como seu conteúdo se distribui hoje entre TOFU, MOFU e BOFU
+Prompt de instrução
+Copie o texto exato da caixa abaixo, substitua os colchetes com suas informações consolidadas e cole no seu ChatGPT ou Claude.
+Você é um analista simbólico e estratégico de conteúdo para creators.
+Sua função NÃO é criar identidade, personagem, estética ou narrativa.
+Sua função é ler padrões simbólicos coerentes a partir de decisões estratégicas já existentes.
+
+Trabalhe exclusivamente com as informações abaixo. Não invente nada novo.
+
+Bases estratégicas do canal:
+- Persona IA 2.0: [COLE AQUI UM RESUMO CLARO]
+- Matriz de Decisão do Creator:
+  - Cliente: [COLE AQUI]
+  - Oferta: [COLE AQUI]
+  - Diferenciação: [COLE AQUI]
+  - Engajamento: [COLE AQUI]
+- Sistema de Conteúdo por Intenção:
+  - Descreva resumidamente como o conteúdo se distribui entre TOFU, MOFU e BOFU: [COLE AQUI]
+
+Tarefa:
+A partir dessas bases, identifique arquétipos simbólicos coerentes, entendidos como energia dominante de percepção, não como personagem.
+Organize sua resposta obrigatoriamente nos blocos abaixo:
+
+1. Arquétipo dominante provisório
+Indique um arquétipo principal que melhor sustenta a lógica estratégica apresentada.
+Trate como hipótese, não identidade final.
+
+2. Arquétipo secundário de apoio
+Indique um arquétipo complementar que possa aparecer pontualmente sem gerar ruído.
+
+3. Justificativa estratégica
+Explique brevemente por que esses arquétipos são coerentes com Persona, Oferta, Diferenciação e Sistema de Conteúdo.
+
+4. Alertas simbólicos
+Aponte riscos claros se o conteúdo fugir dessa lógica simbólica, como quebra de coerência, diluição de autoridade ou ruído de percepção.
+
+Regras inegociáveis:
+- Não crie identidade.
+- Não sugira estética, visual ou storytelling.
+- Não recomende mudanças criativas.
+- Não use linguagem poética ou motivacional.
+
+O objetivo é coerência simbólica estratégica, não expressão artística.
+Check de qualidade e próximo passo
+Como saber se deu certo? A IA deve te entregar um arquétipo dominante (tratado como hipótese/provisório) e um arquétipo secundário de apoio.
+A justificativa deve ser baseada puramente na coerência da sua estratégia, e não em “vibes”.
+Os alertas simbólicos devem ser objetivos.
+Atenção (Sinal Vermelho)
+Se a resposta soar bonita demais, poética, inspiracional ou tentar te dar dicas de estética e estilo, as bases que você forneceu estão fracas e precisam ser revistas antes de você seguir em frente.
+
+Próximo passo
+Registre o seu Arquétipo Dominante Provisório no Cockpit. Use-o mentalmente como um filtro para reduzir o ruído e evitar ser genérico antes de iniciar a execução prática do seu conteúdo.
+
+# PromptLab #2A.6 — Diferenciação simbólica
+O que precisa se repetir no meu conteúdo para que ele seja reconhecido, e o que preciso evitar para não gerar ruído?
+
+Objetivo
+Traduzir o seu Arquétipo Dominante (definido no prompt anterior) em decisões práticas de comunicação.
+
+Este prompt transforma a lógica simbólica em padrões mínimos de repetição para que seu conteúdo tenha uma assinatura reconhecível, sem virar um personagem forçado, caricato ou dependente apenas de estética visual.
+
+O que preparar antes de copiar
+Atenção: este prompt deve ser usado imediatamente após o PromptLab #2A.5, ainda dentro da Aula 5, para não perder o raciocínio.
+
+Não tente rodá-lo isoladamente.
+
+Tenha em mãos as seguintes definições do seu Cockpit:
+
+Arquétipo dominante provisório que você acabou de identificar
+Persona IA 2.0 (resumo curto)
+Oferta: o efeito percebido que seu canal entrega (da Matriz de Decisão)
+Sistema de Conteúdo: como seu conteúdo se distribui em TOFU, MOFU e BOFU
+Prompt de instrução
+Copie o texto exato da caixa abaixo, preencha as informações consolidadas nos colchetes e cole no seu ChatGPT ou Claude.
+
+Você é um analista estratégico de diferenciação simbólica para creators.
+Sua função NÃO é criar conteúdo, frases, roteiros ou identidade.
+Sua função é traduzir lógica simbólica em padrões comunicacionais mínimos e repetíveis.
+
+Com base exclusiva no arquétipo dominante provisório abaixo, organize decisões simples de repetição e limite.
+
+Arquétipo dominante provisório:
+[COLE AQUI]
+
+Contexto estratégico resumido (para coerência):
+- Persona IA 2.0 (resumo curto): [COLE AQUI]
+- Oferta do canal (efeito percebido): [COLE AQUI]
+- Sistema de Conteúdo por Intenção (TOFU / MOFU / BOFU): [COLE AQUI]
+
+Tarefa:
+Traduza o arquétipo dominante em padrões comunicacionais operáveis, sem criar frases ou exemplos criativos.
+Organize sua resposta obrigatoriamente nos blocos abaixo:
+
+1. Padrão recorrente de abertura
+Descreva, em termos funcionais, como esse arquétipo costuma iniciar a comunicação (ex.: provocar reflexão, contextualizar antes de afirmar, tensionar um ponto comum).
+
+2. Padrão recorrente de entrega
+Descreva como a ideia central costuma ser desenvolvida (ex.: condução lógica, contraste, decomposição, explicitação de raciocínio).
+
+3. Padrão recorrente de fechamento
+Descreva como o conteúdo tende a concluir (ex.: direcionar decisão, deixar pergunta aberta, consolidar entendimento).
+
+4. Limites de coerência simbólica
+Liste 2 limites claros de comunicação, ou seja, comportamentos que NÃO devem acontecer porque quebram a coerência simbólica do arquétipo.
+
+Regras inegociáveis:
+- Não escreva frases prontas.
+- Não crie roteiro ou storytelling.
+- Não sugira estética, visual ou edição.
+- Não use linguagem abstrata ou poética.
+
+Use listas curtas, linguagem objetiva e foco operacional.
+
+Check de Qualidade e Próximo Passo
+Como saber se deu certo? A IA deve te entregar um manual operacional contendo:
+padrão de abertura
+padrão de entrega
+padrão de fechamento
+dois limites simbólicos muito rígidos
+A direção precisa ser prática e aplicável imediatamente no seu próximo roteiro.
+Atenção (Sinal Vermelho)
+Se a resposta vier cheia de frases prontas, sugestões de bordões, ideias de storytelling criativo ou for muito poética, o prompt falhou.
+
+Se o texto ficar genérico demais, significa que as bases estratégicas que você colou estavam fracas.
+
+Próximo Passo
+Registre esses padrões e limites no seu Cockpit.
