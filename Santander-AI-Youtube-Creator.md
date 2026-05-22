@@ -2215,6 +2215,91 @@ Próximo passo
 
     Isso será a base direta para montar o seu Mapa de Conteúdo (Calendário).
 
+# PromptLab #2B.4 — Validação de Ritmo Editorial
+
+    Se o ritmo falhar aqui, não é sinal de fracasso. É sinal de ajuste inteligente antes de materializar um plano.
+
+Objetivo
+
+Auditar se a frequência escolhida no passo anterior é realmente coerente com seus pilares, seu estágio atual e seu objetivo de consistência por 30 dias.
+
+Este prompt aponta riscos ocultos de sobrecarga criativa ou de subutilização do seu canal, garantindo que o plano seja à prova de abandono.
+O que preparar antes de copiar
+
+Abaixo, preencha com honestidade operacional, não com ambição.
+
+Lembre-se: nada vira calendário agora; isso é checagem de coerência.
+
+Tenha rascunhado:
+
+    Seu estágio atual: em qual momento você está? (ex: início, retomada, crescimento, transição)
+    Seu objetivo: o que você busca nos próximos 30 dias de consistência?
+    Sua frequência: o ritmo mínimo sustentável que você definiu no PromptLab #2B.3
+    Seus pilares: a lista de pilares (1 linha para cada)
+    Seu limite pessoal: o que tira a sua energia e te faz abandonar o canal?
+
+Prompt de instrução
+
+Copie o texto exato da caixa abaixo, substitua os colchetes com a sua realidade e cole no seu ChatGPT ou Claude.
+
+Você vai atuar como um auditor estratégico de ritmo editorial para creators.
+Avalie se o ritmo definido abaixo é coerente com:
+- meus pilares de conteúdo
+- meu estágio atual
+- meu objetivo de consistência por 30 dias
+
+Sua função é apontar riscos e alertas, não sugerir aumento de volume.
+Entregue sua resposta exatamente em 4 blocos:
+
+1. Coerência do ritmo
+Diga se o ritmo está coerente ou desalinhado com meu contexto e pilares.
+
+2. Risco de sobrecarga
+Aponte onde esse ritmo pode quebrar minha constância (energia, tempo, complexidade, vida real).
+
+3. Risco de subutilização estratégica
+Aponte se o ritmo está tão baixo que pode prejudicar consistência percebida, aprendizagem do sistema ou maturação dos pilares, sem sugerir aumento de volume.
+
+4. Ajuste mínimo recomendado (sem aumentar volume)
+Sugira apenas ajustes de distribuição, equilíbrio de pilares ou simplificação de rotina, sem aumentar frequência e sem criar calendário.
+
+Regras obrigatórias:
+- Não sugira aumentar volume.
+- Não proponha formatos, temas, títulos ou roteiros.
+- Não monte calendário.
+- Não otimize para crescimento ou algoritmo.
+- Não compare com outros creators.
+
+Informações de base:
+- Meu estágio atual como creator: [COLE AQUI]
+- Objetivo dos próximos 30 dias: [COLE AQUI]
+- Frequência mínima sustentável definida: [COLE AQUI]
+- Meus pilares (com 1 linha cada):
+  - [PILAR 1]
+  - [PILAR 2]
+  - [PILAR 3]
+- Meu limite pessoal (o que me faz abandonar): [COLE AQUI]
+
+Check de qualidade e próximo passo
+
+    Como saber se deu certo? A IA deve atuar como uma auditora rigorosa, entregando os 4 blocos exatos de diagnóstico:
+        Coerência
+        Sobrecarga
+        Subutilização
+        Ajuste
+    O foco da resposta deve ser no equilíbrio, sem nenhuma sugestão de “como crescer mais rápido”.
+
+Atenção (Sinal Vermelho)
+
+Se a IA tentar montar o seu calendário da semana, der ideias de vídeos ou sugerir que você poste mais vezes, ela ignorou as regras do prompt.
+Próximo passo
+
+    Esse é o filtro final.
+    Se a IA apontar que o seu plano vai te esgotar, reduza o ritmo agora.
+    Registre a sua decisão final no Cockpit para levarmos isso para o Desafio de Criação de 30 Dias.
+
+
+
 # PromptLab #2B.5 — Validação de Clareza e Descoberta
 
     Conteúdo claro é descoberto. Conteúdo confuso é ignorado.
