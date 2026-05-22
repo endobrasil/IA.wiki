@@ -1979,3 +1979,490 @@ O que fazer após a auditoria
 
     Copie e cole o link público do seu Cockpit (Notion) logo abaixo do resultado da auditoria.
     Finalize o desafio.
+
+# Decidindo conteúdo a partir de dados e IA
+
+PromptLab #2B.1 — Leitura de Sinais e Tendências
+
+    Dados não dizem o que criar. Eles mostram onde vale a pena decidir.
+
+Objetivo
+
+Ajudar você a sair do achismo puro e organizar sinais estratégicos antes de qualquer planejamento editorial.
+
+O foco aqui não é que a IA te diga "o que postar", mas sim iluminar o cenário e os padrões reais de interesse ao redor do seu território de conteúdo.
+O que preparar antes de copiar
+
+Atenção: você não precisa de um canal grande ou de métricas avançadas para este passo. Poucos sinais bem observados já são suficientes.
+
+Aja como um observador atento, não como um marqueteiro. Liste em frases curtas coisas como:
+
+    perguntas que aparecem repetidamente (nos seus comentários ou de concorrentes)
+    temas que sempre voltam sob ângulos diferentes
+    dúvidas que geram comentários recorrentes
+    assuntos que geram muita atenção, mas também muita confusão
+
+Prompt de instrução
+
+Copie o texto exato da caixa abaixo, substitua os colchetes com as suas observações soltas e cole no seu ChatGPT ou Claude.
+
+Você vai atuar como um analista de sinais estratégicos para creators.
+Vou listar observações soltas sobre meu território de conteúdo.
+Sua função NÃO é sugerir ideias, temas, formatos ou títulos.
+Sua função é organizar padrões e sinais recorrentes a partir do que eu observar.
+
+A partir das informações abaixo, faça:
+1. Identifique padrões de interesse que se repetem
+2. Aponte perguntas implícitas que o público parece tentar responder
+3. Destaque tensões ou confusões comuns (atenção sem clareza)
+4. Separe o que parece sinal consistente do que parece apenas ruído momentâneo
+
+Regras obrigatórias:
+- Não sugira conteúdos, vídeos ou títulos
+- Não otimize para crescimento ou performance
+- Não invente dados que eu não trouxe
+- Se algo estiver genérico ou fraco, diga explicitamente que está genérico
+
+Observações do meu território (sinais percebidos por mim):
+[COLE AQUI SEUS SINAIS EM FRASES CURTAS]
+
+Contexto opcional (se quiser ajudar na leitura):
+- Tema geral do canal: [SEU TEMA]
+- Plataforma principal: [SUA PLATAFORMA]
+- Estágio atual do canal: [INÍCIO, CRESCIMENTO, TRANSIÇÃO]
+- O que eu quero evitar criar: [O QUE NÃO QUER FAZER]
+
+Check de qualidade e próximo passo
+
+    Como saber se deu certo? A IA deve devolver uma leitura fria do cenário, com:
+        sinais que se repetem
+        dúvidas implícitas do público
+        separação entre sinal consistente e ruído
+
+Atenção (Sinal Vermelho)
+
+Se a IA tentar te dar ideias de vídeos, sugerir pautas ou direcionar sua execução de qualquer forma, o prompt falhou. A meta aqui é leitura de terreno, não escolha de caminho.
+Próximo passo
+
+    Não transforme o output em ideias de conteúdo
+    Não crie pilares
+    Não monte calendário ainda
+
+Faça apenas uma coisa: registre no seu Cockpit os sinais que mais se repetem e as dúvidas mais claras.
+
+    Esse material será usado diretamente na Aula 2 (Pilares e Categorias). Sem essa leitura, todo o resto seria só tentativa.
+
+
+# PromptLab #2B.2 — Estruturação Estratégica de Pilares e Categorias
+
+    Sem pilares claros, todo o planejamento seguinte vira remendo. Nada vira conteúdo agora. Tudo vira estrutura.
+
+Objetivo
+
+Transformar os sinais soltos que você mapeou no mercado em um eixo editorial claro e sustentável.
+
+Este prompt organiza suas observações em:
+
+    pilares (territórios temáticos)
+    categorias (ângulos e variações internas)
+
+Ele não gera ideias de vídeos nem monta o seu calendário; ele constrói a fundação que vai sustentar o seu canal ao longo do tempo.
+O que preparar antes de copiar
+
+A IA não vai inventar o seu posicionamento, ela vai organizar o que você observou.
+
+Antes de rodar, tenha o seu Cockpit atualizado e lembre-se: escreva pensando em sustentação, não em criatividade.
+
+Você precisará de:
+
+    Sinais Estratégicos: observações e padrões mapeados no PromptLab anterior (#2B.1)
+    DNA Criativo IA: o seu DNA provisório construído até aqui
+    Tema e Objetivo: território geral do canal e o que você busca a curto/médio prazo
+    O Inegociável: o que você quer evitar produzir de qualquer jeito
+
+Prompt de instrução
+
+Copie o texto exato da caixa abaixo, preencha as informações de base com os dados do seu Cockpit e cole no seu ChatGPT ou Claude.
+
+Você vai atuar como um estrategista editorial para creators.
+Com base nas informações abaixo, sua função é organizar uma estrutura editorial sustentável, composta por pilares e categorias coerentes entre si.
+
+Você NÃO deve:
+- gerar ideias de posts ou vídeos
+- sugerir formatos, títulos ou séries
+- montar calendário ou frequência
+- criar storytelling ou copy
+
+A partir dos sinais e do contexto fornecidos, faça o seguinte:
+1. Estruture até 4 pilares de conteúdo provisórios, coerentes com o posicionamento e sustentáveis no tempo.
+2. Para cada pilar, organize categorias internas possíveis, pensadas como variações estratégicas, não como ideias.
+3. Aponte riscos se houver: pilares demais, pilares genéricos, sobreposição entre pilares ou desalinhamento com o DNA Criativo.
+4. Destaque quais pilares parecem mais fortes e quais exigem cautela.
+
+Formato esperado para cada pilar:
+- Pilar: [Nome]
+- Função estratégica do pilar: [Descrição]
+- Categorias possíveis (como variações internas): [Lista]
+- Risco comum a evitar: [Alerta]
+
+Informações de base:
+- Sinais estratégicos mapeados (PromptLab #2B.1): [COLE AQUI]
+- DNA Criativo IA (provisório): [COLE AQUI]
+- Tema geral do canal: [COLE AQUI]
+- Objetivo do canal (curto ou médio prazo): [COLE AQUI]
+- O que eu quero evitar produzir: [COLE AQUI]
+
+Check de qualidade e próximo passo
+
+    Como saber se deu certo? A IA deve devolver uma lista de até 4 pilares muito claros, com categorias internas organizadas, além de alertas honestos sobre riscos de dispersão ou sobreposição.
+    Não deve existir nenhuma ideia de conteúdo solta na resposta.
+
+Atenção (Sinal Vermelho)
+
+Se a IA começar a listar ideias de vídeos ("Vídeo 1: Como fazer X"), sugerir quadros para o canal ou tentar montar um cronograma de postagens, o prompt falhou.
+
+    O foco aqui é estrutura, não execução.
+
+Próximo passo
+
+    Não transforme as categorias em ideias
+    Não monte seu calendário ainda
+    Vá para o seu Cockpit e registre:
+        pilares escolhidos
+        categorias aceitas
+        riscos apontados pela IA
+        ajustes manuais que você fez
+
+    Esse registro será a sua base obrigatória para a próxima etapa (Aula 3 – Calendário e Frequência).
+
+
+# PromptLab #2B.3 — Frequência Mínima Sustentável
+
+    Se a frequência ignora a sua energia, ela vira abandono silencioso disfarçado de ambição. Sem esse filtro, o plano até começa bonito, mas não continua.
+
+Objetivo
+
+Validar a sua frequência mínima viável de publicação.
+
+O foco aqui não é otimizar para o algoritmo, buscar volume ou comparar o seu canal com o de outros creators; o foco é continuar.
+
+Este prompt ajuda você a responder sem autoengano:
+
+    "Esse ritmo eu consigo sustentar por 30 dias sem me abandonar?"
+
+O que preparar antes de copiar
+
+A frequência validada aqui não define quem você é como creator. Ela define apenas o ritmo mais inteligente para o seu momento atual.
+
+Responda com honestidade prática, não com ambição projetada.
+
+Reflita: quantas vezes por semana você consegue publicar por 30 dias seguidos, sem depender de motivação extraordinária?
+
+Tenha em mãos:
+
+    A sua aposta de frequência (ex: 1 vídeo longo por semana e 2 shorts)
+    Os seus pilares (resumo dos pilares definidos no PromptLab #2B.2)
+    Seu contexto real (quanto tempo livre você tem na semana? o que você quer evitar a todo custo? ex: exaustão, atraso, abandonar o canal)
+
+Prompt de instrução
+
+Copie o texto exato da caixa abaixo, substitua os colchetes com a sua realidade e cole no seu ChatGPT ou Claude.
+
+Você vai atuar como um analista estratégico de ritmo editorial para creators.
+Avalie se a frequência de publicação definida abaixo é sustentável e coerente com meu contexto atual.
+
+Considere exclusivamente:
+- meus pilares de conteúdo
+- meu estágio atual como creator
+- minha disponibilidade real
+- meu objetivo de consistência por 30 dias
+
+Aponte:
+1. Se o ritmo está coerente ou desalinhado
+2. Riscos de sobrecarga criativa
+3. Riscos de subutilização estratégica
+
+Regras obrigatórias:
+- Não sugira aumentar volume
+- Não proponha formatos, temas ou calendário detalhado
+- Não compare com outros creators
+- Não otimize para crescimento ou algoritmo
+
+Informações de base:
+- Frequência definida por mim (em 1 ou 2 linhas): [COLE AQUI]
+- Pilares de conteúdo (resumo): [COLE AQUI]
+
+Contexto atual (opcional, mas recomendado):
+- Tempo semanal disponível: [COLE AQUI]
+- Objetivo dos próximos 30 dias: [COLE AQUI]
+- O que quero evitar (ex.: exaustão, atraso, abandono): [COLE AQUI]
+
+Check de qualidade e próximo passo
+
+    Como saber se deu certo? A IA deve atuar como uma conselheira fria, te dando uma leitura clara se a sua meta é coerente ou se há desalinhamento.
+    Ela deve apontar alertas de risco objetivos, ajudando a equilibrar sua energia com os seus pilares.
+
+Atenção (Sinal Vermelho)
+
+Se a IA te sugerir táticas de crescimento, tentar aumentar o seu volume de postagens ou começar a te dar ideias de vídeos, ela quebrou a regra do prompt. Ignore essas sugestões.
+Próximo passo
+
+    Ajuste a sua frequência apenas se a IA apontar um risco estrutural grave (ex: você prometeu postar 5 vezes por semana tendo apenas 2 horas livres).
+    Depois, vá para o seu Cockpit e registre:
+        a frequência final escolhida
+        os alertas de risco
+        os seus limites pessoais
+
+    Isso será a base direta para montar o seu Mapa de Conteúdo (Calendário).
+
+# PromptLab #2B.5 — Validação de Clareza e Descoberta
+
+    Conteúdo claro é descoberto. Conteúdo confuso é ignorado.
+
+Objetivo
+
+Avaliar se sua headline, descrição e estrutura deixam o tema central claro e compreensível, tanto para espectadores quanto para a plataforma.
+
+Este prompt atua como um auditor rigoroso, identificando ambiguidades e excessos criativos. Ele não reescreve texto, não faz otimização de SEO e não sugere melhorias criativas.
+O que preparar antes de copiar
+
+Não escreva como um copywriter tentando impressionar. Escreva como alguém organizando um raciocínio lógico.
+
+Você precisa ter a base estrutural do seu vídeo definida antes de rodar a auditoria.
+
+Tenha em mãos:
+
+    Pilar e intenção: a qual pilar esse conteúdo pertence e qual é sua intenção (ex: informar, esclarecer, orientar, provocar decisão)
+    Headline provisória: o título que você pensou
+    Descrição curta: 2 a 5 linhas resumindo o vídeo
+    Estrutura resumida: 3 blocos simples de 1 linha cada (Abertura, Entrega, Fechamento)
+
+Prompt de instrução
+
+Copie o texto exato da caixa abaixo, preencha as informações entre colchetes e cole no seu ChatGPT ou Claude.
+
+Você vai atuar como um auditor de clareza e descoberta para conteúdo em YouTube.
+Avalie se os elementos abaixo funcionam como um sistema claro e compreensível, tanto para humanos quanto para a plataforma.
+
+Analise exclusivamente:
+- clareza do tema central
+- coerência entre headline, descrição e estrutura
+- facilidade de entendimento para alguém que nunca viu meu conteúdo
+- legibilidade semântica para a plataforma (sem SEO técnico)
+
+Aponte apenas diagnósticos e alertas. Entregue sua análise em 4 blocos:
+
+1. Clareza temática
+O tema central está claro ou ambíguo? Diga onde há confusão, excesso de abstração ou falta de foco.
+
+2. Coerência do sistema (headline, descrição e estrutura)
+Avalie se esses elementos se reforçam ou se competem entre si. Aponte desalinhamentos.
+
+3. Riscos de excesso criativo
+Identifique onde a criatividade prejudica entendimento, descoberta ou expectativa correta.
+
+4. Alertas de atenção
+Liste alertas objetivos que eu devo observar antes de seguir para gravação, sem sugerir reescrita.
+
+Regras obrigatórias:
+- Não reescreva headline, descrição ou estrutura.
+- Não sugira títulos alternativos.
+- Não otimize para SEO ou algoritmo.
+- Não proponha melhorias criativas.
+- Não gere exemplos.
+
+Informações para análise:
+- Pilar do conteúdo: [COLE AQUI]
+- Intenção principal do conteúdo: [COLE AQUI]
+- Headline provisória: [COLE AQUI]
+- Descrição curta: [COLE AQUI]
+- Estrutura resumida:
+  - Abertura: [1 LINHA]
+  - Entrega: [1 LINHA]
+  - Fechamento: [1 LINHA]
+
+Check de qualidade e próximo passo
+
+    Como saber se deu certo? A IA deve trazer um diagnóstico cirúrgico sobre a clareza do seu conteúdo, apontando falhas e desalinhamentos de forma fria e objetiva.
+
+Atenção (Sinal Vermelho)
+
+Se a resposta vier bonita demais, reescrevendo seu título, sugerindo palavras-chave de SEO ou dando dicas criativas para o vídeo, o prompt falhou e a IA ignorou as regras.
+Próximo passo
+
+Ajuste as ambiguidades apontadas pela IA. Com tudo claro, você fecha o Curso 2.
+
+    O próximo passo é registrar esse conteúdo e entrar de cabeça no Desafio de Criação.
+
+
+# Consolidação e Auditoria Estratégica
+
+Se você chegou até aqui, algo fundamental já mudou: você parou de tratar conteúdo como improviso.
+
+Este texto não foi criado para ensinar algo novo. Ele existe para organizar o que você já construiu, conectar decisões e dar acabamento estratégico ao módulo.
+
+Pense nele como um manual mental, não como um guia de execução.
+
+Use este material quando:
+
+    sentir que está produzindo sem clareza
+    o plano parecer confuso
+    precisar revisar decisões sem recomeçar do zero
+
+Conteúdo é sistema, não post
+
+Conteúdo não é post. É sistema.
+
+Conteúdo não é post isolado. É sistema editorial.
+
+Quando o conteúdo é tratado como post isolado, o esforço nunca termina. Cada publicação vira uma nova pergunta: “e agora, o que eu posto?”.
+
+Isso gera:
+
+    cansaço criativo
+    sensação constante de recomeço
+    dificuldade real de manter consistência
+
+O que você construiu neste módulo é um sistema editorial. Um sistema serve para:
+
+    reduzir decisões repetidas
+    permitir repetição sem desgaste
+    criar reconhecimento ao longo do tempo
+    proteger você do improviso constante
+
+    Criatividade não morre com sistema. Ela sofre quando não existe nenhum.
+
+Leitura de sinais vem antes da criação
+
+Um erro comum é acreditar que dados dizem o que criar. Eles não dizem.
+
+Neste curso, dados são tratados como sinais, não como ordens.
+
+A leitura correta de sinais ajuda você a decidir melhor, respondendo perguntas como:
+
+    isso está vivo ou saturado?
+    existe interesse real ou apenas barulho?
+    esse tema aproxima ou afasta meu público?
+
+A IA entra como apoio cognitivo, ajudando a enxergar padrões que sozinhos passam despercebidos.
+
+    Regra central: dados não escolhem caminhos, eles iluminam o terreno para que você decida melhor.
+
+Pilares sustentam. Categorias movimentam.
+
+Pilares de conteúdo não são listas de temas. Eles são estruturas de sustentação.
+
+Um pilar bem definido:
+
+    conecta propósito, público e valor
+    suporta repetição sem desgaste
+    orienta decisões futuras com menos esforço
+
+Poucos pilares fortes são melhores do que muitos pilares soltos. Excesso gera dispersão. Generalização gera monotonia.
+
+Dentro de cada pilar, existem categorias. As categorias permitem:
+
+    variar ângulos
+    aprofundar temas
+    testar abordagens sem quebrar coerência
+
+    Pilares mantêm o eixo. Categorias dão movimento.
+
+Ritmo vence intenção
+
+Calendário não existe para organizar posts. Ele existe para proteger sua energia.
+
+Frequência não é meta de crescimento. É decisão de sustentabilidade.
+
+Publicar menos pode gerar mais consistência. Publicar mais sem critério leva ao abandono silencioso.
+
+Não existe frequência certa. Existe frequência possível para este momento da sua vida.
+
+Rotina funciona porque:
+
+    elimina decisões diárias
+    reduz frustração
+    cria previsibilidade sem rigidez
+
+Quando o calendário fica complexo demais, geralmente não é maturidade. É insegurança disfarçada.
+Copy é organização de pensamento
+
+Neste módulo, copy não é persuasão agressiva. É clareza estrutural aplicada à escrita.
+
+Todo conteúdo precisa cumprir três funções básicas:
+
+    abrir com clareza
+    entregar o que prometeu
+    fechar sem confundir
+
+Quando isso não acontece:
+
+    o público se perde
+    a mensagem se dilui
+    retenção cai por confusão, não por falta de interesse
+
+Escrever bem aqui significa saber:
+
+    o que você promete
+    o que você entrega
+    por que alguém deveria continuar
+
+    Não é escrever bonito. É escrever com intenção.
+
+Atenção, descoberta e coerência trabalham juntas
+
+No YouTube, texto não vive em lugares separados. Ele opera em camadas do mesmo sistema.
+
+    Thumbnail chama
+    Headline explica
+    Descrição contextualiza
+
+Esses elementos trabalham juntos.
+
+A escrita precisa funcionar em três leituras ao mesmo tempo:
+
+    humana
+    algorítmica
+    visual
+
+Erros comuns quebram esse sistema rapidamente:
+
+    títulos criativos demais que não dizem nada
+    repetir o mesmo texto na thumbnail e no título
+    descrições confusas e genéricas
+
+    Regra prática: clareza sempre vence criatividade excessiva. Não é SEO técnico. É ser entendido.
+
+IA como auditor, não como atalho
+
+Ao longo deste módulo, a IA tem um papel claro:
+
+    validar coerência
+    apontar ambiguidades
+    ajudar você a enxergar riscos
+
+Ela não decide por você. Ela não cria plano automático. Ela não dita frequência ou temas.
+
+Quanto mais claro for seu raciocínio, mais útil a IA se torna. Quanto mais confuso, mais dependência ela gera.
+Fechamento estratégico
+
+Ao final deste módulo, o ganho real não é um calendário pronto. É capacidade de decisão.
+
+Agora você consegue:
+
+    escolher melhor o que priorizar
+    ignorar o que não faz sentido
+    sustentar uma rotina simples
+    ajustar sem se perder
+
+Volte a este texto sempre que:
+
+    o conteúdo começar a pesar
+    o plano parecer confuso
+    a pressa por crescer rápido aparecer
+
+    Estratégia não acelera o conteúdo. Ela impede que você volte para trás.
+
+Use este material como base. Não como regra. Não como promessa. Mas como estrutura para continuar.
+
+
