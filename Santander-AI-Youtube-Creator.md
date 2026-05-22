@@ -2551,3 +2551,377 @@ Volte a este texto sempre que:
 Use este material como base. Não como regra. Não como promessa. Mas como estrutura para continuar.
 
 
+
+# Desafio
+Desafio Criativo — Mapa de Conteúdo IA de 30 Dias
+O que você vai fazer
+
+Neste desafio, você irá organizar e consolidar tudo o que foi construído ao longo do Curso 2.
+
+Você não vai:
+
+    inventar um novo posicionamento
+    escrever roteiros
+    pensar em design, edição ou SEO técnico
+
+    O foco é planejamento estratégico aplicado.
+
+O que guia este desafio
+
+Você usa exclusivamente:
+
+    leitura de sinais
+    pilares e categorias
+    frequência sustentável
+    copy estrutural como organização de pensamento
+
+Ao final, você terá um Mapa de Conteúdo IA de 30 dias, documentado no Cockpit, pronto para ser executado nos próximos módulos.
+Como o desafio funciona
+
+O desafio é dividido em etapas sequenciais, executadas fora da plataforma, no LLM de sua preferência.
+
+Você deve:
+
+    escolher um único LLM (ChatGPT, Gemini, Copilot, Claude ou similar)
+    criar um único chat
+    usar esse mesmo chat do início ao fim
+    executar os prompts exatamente como orientado
+    registrar cada resultado no Cockpit
+
+A plataforma não executa o desafio. Ela apenas organiza o percurso e valida o avanço.
+Estrutura de cada etapa
+
+Cada etapa contém:
+
+    uma instrução clara
+    um prompt objetivo para uso no LLM
+    uma ação prática obrigatória no Cockpit
+    um avanço consciente para a próxima etapa
+
+Regras essenciais
+
+    Não troque de chat no meio do desafio
+    Todo o contexto deve permanecer ativo no mesmo LLM
+
+Fluxo correto
+
+    Leia a etapa na plataforma
+    Execute o prompt no LLM escolhido
+    Registre o resultado no Cockpit
+    Volte à plataforma
+    Clique em PRÓXIMO
+
+Ótimo. Mantemos o ritmo.
+
+# Passo 1/6 — Preparar o Contexto de Planejamento
+O que você vai fazer neste passo
+
+Você vai preparar o campo de trabalho no LLM, deixando explícito que este chat será usado exclusivamente para planejamento estratégico.
+
+    Nada de produção
+    Nada de execução
+    Nada de criatividade solta
+
+Instrução
+
+    Abra um único chat no LLM de sua preferência.
+    Copie e cole o prompt abaixo exatamente como está.
+
+Prompt — Contexto de Planejamento Estratégico
+
+text
+
+Este chat será usado exclusivamente para consolidar meu planejamento estratégico de conteúdo.
+
+Não gere ideias criativas.
+
+Não escreva roteiros.
+
+Não proponha formatos, SEO técnico ou automações.
+
+Considere que já defini:
+
+- Pilares de conteúdo
+
+- Categorias por pilar
+
+- Frequência sustentável
+
+- Copy estrutural como organização de pensamento
+
+Seu papel é me ajudar a organizar, validar e auditar coerência estratégica.
+
+Ação no Cockpit
+
+Nenhuma ação ainda. Este passo apenas prepara o campo de trabalho.
+
+Clique em PRÓXIMO.
+Dá para perceber que você está evoluindo. Siga.
+
+# Passo 2/6 — Consolidar Pilares e Categorias
+O que você vai fazer neste passo
+
+Você vai organizar seus pilares e categorias, sem criar novos temas.
+
+    O objetivo aqui é clareza estrutural, não volume, não criatividade.
+
+Prompt — Consolidação de Pilares e Categorias
+
+text
+
+Com base nos pilares e categorias que já defini,
+
+organize cada pilar com:
+
+- objetivo estratégico
+
+- tipos de temas que pertencem a ele
+
+- o que claramente NÃO pertence a esse pilar
+
+
+
+Não crie novos pilares.
+
+Não gere ideias de vídeos.
+
+Ação no Cockpit
+
+    Registre os pilares e categorias no bloco Mapa Editorial.
+    Clique em PRÓXIMO.
+
+Fluxo mantido. Próximo.
+
+# Passo 3/6 — Definir Frequência Sustentável
+O que você vai fazer neste passo
+
+Você vai transformar intenção estratégica em ritmo possível, sem romantizar consistência.
+
+    Aqui, frequência não é meta de crescimento. É decisão de sustentabilidade por 30 dias.
+
+Prompt — Frequência Sustentável
+
+text
+
+Com base nos meus pilares e na minha rotina atual,
+
+avalie se a frequência abaixo é sustentável por 30 dias.
+
+Aponte riscos de sobrecarga ou subutilização.
+
+Não sugira aumentar volume.
+
+Ação no Cockpit
+
+    Registre a frequência mínima escolhida
+    Registre os alertas de risco percebidos
+
+Clique em PRÓXIMO.
+Avançando bem. Continue.
+O que foi ajustado
+
+    linguagem instrucional
+    profundidade certa (sem alongar)
+    inclusão explícita do PromptLab #2B.5 — Validação de Clareza e Descoberta como etapa final de refinamento cognitivo
+    coerência total com tudo que veio antes
+
+    Nada foi inventado. Apenas organizado no lugar certo.
+
+Ótimo. Mantemos o ritmo.
+
+# Passo 4/6 — Construir o Mapa de Conteúdo IA (30 Dias)
+Objetivo
+
+    Transformar decisões estratégicas em microplanejamento visível.
+    Organizar o que já foi decidido em uma estrutura de 30 dias.
+    Avançar sem criar conteúdo, roteiros ou executar tarefas técnicas.
+
+Como usar este passo
+
+Este é um passo de organização. Você não escreve posts nem desenvolve roteiros. Você apenas transforma as escolhas estratégicas em um calendário claro e operacional.
+Prompt — Organização do Calendário Estratégico
+
+text
+
+Organize um mapa de conteúdo de 30 dias usando apenas:
+
+- pilares
+
+- categorias
+
+- frequência definida
+
+
+
+Formato obrigatório:
+
+Semana | Pilar | Categoria | Intenção
+
+
+
+Não escreva títulos.
+
+Não crie roteiros.
+
+Não pense em SEO técnico.
+
+Ação no Cockpit
+
+    Registre o calendário no Notion ou no Sheets.
+    Use o bloco "Mapa de Conteúdo 30 Dias".
+
+Validação
+
+    O plano está no formato Semana | Pilar | Categoria | Intenção.
+    Não há títulos de vídeo ou roteiros naquele registro.
+    O foco está na estruturação do plano, não na produção.
+    Tudo está pronto para seguir ao próximo passo.
+
+Clique em PRÓXIMO
+Fluxo mantido. Próximo.
+
+# Passo 5/6 — Auditoria Estratégica Final de Coerência
+Objetivo
+
+    Validar se o sistema de conteúdo faz sentido como um todo.
+    Identificar ruído, incoerências ou excessos antes de avançar para a execução.
+    Garantir que pilares, categorias, frequência e intenção editorial estejam alinhados.
+
+Como usar este passo
+
+Este passo é uma auditoria estratégica. Você não cria conteúdo nem altera o plano em profundidade. O foco é diagnosticar a coerência do planejamento existente.
+Prompt — Auditoria Estratégica Final
+
+text
+
+Avalie se o planejamento abaixo é coerente entre:
+
+- pilares
+
+- categorias
+
+- frequência
+
+- intenção editorial
+
+
+
+Aponte:
+
+- pontos fortes claros
+
+- incoerências
+
+- excessos ou lacunas
+
+
+
+Não proponha expansão.
+
+Não reescreva o plano.
+
+Ação no Cockpit
+
+    Registre alertas de incoerência.
+    Liste pontos fortes do sistema.
+    Anote ajustes manuais necessários, se houver.
+
+Validação
+
+    A auditoria foi feita sem criar conteúdo adicional.
+    Foram identificados pontos fortes e problemas de coerência.
+    O plano permanece intacto, com apenas ajustes ou sinais documentados.
+    O sistema está pronto para avançar após a correção dos problemas detectados.
+
+Clique em PRÓXIMO.
+Sem ruídos até aqui. Próximo.
+
+# Passo 6/6 — Validação de Clareza e Descoberta
+Objetivo
+
+    Fechar o desafio com uma revisão de clareza e descoberta.
+    Verificar se o planejamento é compreensível para pessoas e claro para a plataforma.
+    Identificar excesso criativo que possa gerar confusão.
+
+Como usar este passo
+
+Este é um passo de avaliação. A IA não reescreve o plano. O papel é apontar ambiguidades, riscos de interpretação e falta de clareza.
+Prompt — Validação de Clareza e Descoberta
+
+text
+
+Avalie se o planejamento abaixo apresenta clareza de tema e descoberta adequada.
+
+Considere:
+
+- se os temas são compreensíveis para humanos
+
+- se a lógica ajuda a plataforma a entender o assunto
+
+- se há excesso criativo que gera ambiguidade
+
+
+
+Aponte apenas:
+
+- pontos confusos
+
+- sobreposição de intenção
+
+- riscos de falta de clareza
+
+
+
+Não reescreva.
+
+Não otimize.
+
+Não faça SEO técnico.
+
+Não sugira melhorias criativas.
+
+Ação no Cockpit
+
+    Registre alertas de clareza.
+    Liste pontos que exigem simplificação futura.
+    Anote observações para os próximos módulos.
+
+Validação
+
+    A análise foi feita sem reescrever ou otimizar o plano.
+    Foram identificados pontos confusos ou sobreposição de intenção.
+    Foram documentados riscos de falta de clareza.
+    O passo fecha o desafio pronto para a próxima fase.
+
+Clique em PRÓXIMO.
+Esse trecho cumpre o papel dele. Avance.
+Encerramento do Desafio
+O que você concluiu
+
+    Um sistema de decisão, não um plano engessado.
+    Um modelo utilizável, não conteúdo pronto.
+    Uma base estratégica, não uma promessa de crescimento rápido.
+
+Por que isso importa
+
+    Se criar parecia confuso, agora existe estrutura.
+    Se cada ideia exigia esforço, agora existe critério.
+    Se a ansiedade vinha do “o que postar”, agora ela dá lugar a clareza.
+
+Este material não precisa estar perfeito. Ele precisa estar honesto, utilizável e coerente com o seu momento atual.
+Último passo
+
+    Copie o link final do material organizado no seu Cockpit.
+    Cole o link no campo de entrega.
+    Clique em FINALIZAR.
+
+Fechamento estratégico
+
+    Este desafio não encerra sua jornada.
+    Ele marca o ponto em que você deixa de improvisar e passa a operar com intenção.
+
+Quando o cansaço aparecer, volte aos critérios. Quando a dúvida surgir, revise a estrutura. Quando a pressa tentar assumir o controle, lembre-se:
+
+    estrutura precede velocidade.
+
+Clique em FINALIZAR e avance.
