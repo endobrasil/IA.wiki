@@ -1,3 +1,4 @@
+# https://www.notion.so/Caderno-de-estudos-fa8a5632151f4441bd1e7ed3ba169383?source=copy_link
 # "Sistema que começa pesado não termina"
 Objetivo do prompt
 
@@ -2925,3 +2926,420 @@ Quando o cansaço aparecer, volte aos critérios. Quando a dúvida surgir, revis
     estrutura precede velocidade.
 
 Clique em FINALIZAR e avance.
+
+
+
+# Criação e estrutura técnica do canal
+## Como montar a arquitetura invisível de um canal que cresce
+
+# Prompt 3A.1 — Raio-X de Clareza do Canal
+"Clareza não nasce de criatividade. Ela nasce de decisões explícitas."
+
+Objetivo
+Auditar se o seu canal se explica de forma simples, coerente e legível no primeiro contato, ou se existe uma “confusão silenciosa” na sua embalagem.
+
+Este prompt serve para tornar visível:
+
+ambiguidade
+falta de foco
+promessas excessivas
+Atenção: este prompt não melhora o seu canal nem cria nomes. Ele apenas revela o estado atual de clareza.
+
+O que preparar antes
+Tenha no Cockpit e pronto para colar:
+
+Nome do canal: o seu nome provisório.
+Descrição-base: o texto atual em até 5 linhas.
+Intenção declarada: 1 frase simples respondendo “Este canal existe para…”.
+Não tente explicar demais ou justificar suas escolhas para a IA. O objetivo é testar a clareza percebida de fora, não a sua intenção interna.
+
+Prompt de instrução
+Você é um analista de clareza e coerência para canais no YouTube. Vou colar abaixo o nome provisório do meu canal, a descrição-base e a intenção que eu acredito estar comunicando.
+
+Sua tarefa NÃO é melhorar, reescrever ou sugerir alternativas. Sua tarefa é diagnosticar clareza.
+
+Analise exclusivamente:
+- O que fica claro imediatamente
+- O que fica ambíguo ou confuso
+- O que parece excessivo ou genérico
+- O que não está sendo dito, mas é sugerido implicitamente
+- Se nome, descrição e intenção parecem contar a mesma história
+
+Regras importantes:
+- Não sugira nomes, descrições ou melhorias
+- Não otimize para SEO
+- Não julgue se é bom ou ruim
+- Apenas torne visível o estado atual de compreensão
+
+Nome do canal: [COLE AQUI]
+Descrição-base do canal: [COLE AQUI]
+Intenção declarada pelo creator: [COLE AQUI]
+Copiado
+Check de qualidade
+O resultado ideal deve conter exatamente:
+
+o que fica claro em até 10 segundos
+os pontos de confusão
+os riscos de interpretação errada
+o nível de coerência geral (alta, média ou baixa)
+Sinal vermelho: se a IA começar a sugerir listas de novos nomes para o seu canal ou reescrever a sua descrição usando técnicas de copy, o prompt foi mal executado.
+
+Próximo passo
+Não corrija nada imediatamente. Apenas registre no seu Cockpit:
+
+pontos de clareza
+pontos de confusão
+o que você quer manter provisoriamente
+o que precisará ser ajustado depois
+Retomaremos esse diagnóstico nas próximas aulas.
+
+# Prompt 3A.2 — Nome Provisório com Intenção
+"Nome provisório não é erro. Nome inconsciente é. Um nome não precisa ser definitivo, mas ele precisa ser explicável."
+
+Objetivo
+Auditar se o nome provisório do seu canal comunica com clareza:
+
+o território em que ele existe
+o assunto que o público pode esperar
+Este prompt evita nomes vazios ou contraditórios, expondo o que o seu nome atual comunica para alguém que nunca te viu.
+
+Atenção: este prompt não escolhe o nome do canal nem dá ideias criativas; ele é um filtro de clareza e risco.
+
+O que preparar antes
+Tenha registrado no seu Cockpit:
+
+Nome provisório: o nome atual do seu canal.
+Intenção do canal: uma frase simples sobre o que ele busca fazer.
+Território principal: a grande área do seu conteúdo, por exemplo educação, carreira, IA, lifestyle, negócios.
+Não justifique o nome nem tente explicar a história por trás dele para a IA. Avalie o nome como se fosse a primeira vez que alguém o vê.
+
+Prompt de instrução
+Você é um analista de clareza e posicionamento para canais no YouTube. Vou colar abaixo o nome provisório do meu canal, a intenção do canal e o território principal.
+
+Sua tarefa NÃO é sugerir nomes melhores. Sua tarefa é diagnosticar o que esse nome comunica para alguém que não me conhece.
+
+Analise exclusivamente:
+- O que o nome comunica imediatamente
+- Que tipo de canal uma pessoa imagina ao ler esse nome
+- Se o nome indica território, direção ou tema (mesmo que amplo)
+- Riscos de o nome ser genérico, vazio ou ambíguo
+- Possíveis interpretações erradas ou confusas
+- Se o nome ajuda ou atrapalha a leitura inicial do canal
+
+Regras importantes:
+- Não sugira novos nomes
+- Não reescreva o nome
+- Não avalie criatividade ou estética
+- Não considere branding final
+- Apenas torne explícito o significado percebido
+
+Nome provisório do canal: [COLE AQUI]
+Intenção do canal (1 frase): [COLE AQUI]
+Território principal: [COLE AQUI]
+Copiado
+Check de qualidade
+O resultado ideal deve trazer:
+
+a leitura imediata do nome
+o território percebido
+os riscos de confusão
+o nível de coerência entre o nome e a intenção declarada
+Sinal vermelho: se a IA começar a listar ideias de novos nomes alternativos para o seu canal, o prompt foi mal utilizado.
+
+Próximo passo
+Não troque o nome automaticamente.
+
+Registre no seu Cockpit:
+
+o que o nome comunica bem
+onde ele é fraco ou ambíguo
+se você quer mantê-lo provisoriamente, ajustá-lo agora ou revisá-lo em outro módulo
+Decida conscientemente antes de avançar.
+
+# Prompt 3A.3 — Descrição-base funcional do canal
+"Descrição boa não é longa, é compreensível. Se a descrição não se explica sozinha, o conteúdo vai precisar se explicar o tempo todo."
+
+Objetivo
+Auditar se a descrição do seu canal cumpre a função mínima:
+
+explicar, em poucos segundos, sobre o que é o canal
+deixar claro para quem ele existe
+indicar o que se pode esperar do conteúdo
+O foco não é escrever um texto bonito ou otimizado para SEO. O objetivo é identificar descrições vagas, excesso de informação ou promessas confusas.
+
+O que preparar antes
+Tenha no seu Cockpit:
+
+Nome provisório: o nome atual do seu canal.
+Intenção do canal: uma frase simples declarando para que o canal existe.
+Descrição-base atual: o texto exatamente como está (mesmo que ainda pareça incompleto).
+Não edite a descrição antes de rodar o prompt e não tente explicar para a IA o que você “quis dizer”. Avalie o texto cru como se fosse um visitante novo chegando agora.
+
+Prompt de instrução
+Você é um analista de clareza e leitura inicial para canais no YouTube. Vou colar abaixo o nome do meu canal, a intenção declarada e a descrição-base atual.
+
+Sua tarefa NÃO é reescrever o texto. Sua tarefa é avaliar se a descrição se explica de forma simples e coerente para alguém que não me conhece.
+
+Analise exclusivamente:
+- Se alguém entende rapidamente sobre o que é o canal
+- Se fica claro para quem o canal é
+- Se o texto é legível em uma leitura rápida
+- Se existe excesso de informação que confunde
+- Se há frases genéricas que não comunicam nada
+- Se a descrição promete algo que não está claro como será entregue
+- Se existe desalinhamento entre intenção declarada e descrição escrita
+
+Regras importantes:
+- Não reescreva a descrição
+- Não sugira SEO, palavras-chave ou CTA
+- Não embeleze o texto
+- Não avalie performance ou crescimento
+- Apenas diagnóstico de clareza, coerência e risco de confusão
+
+Nome provisório do canal: [COLE AQUI]
+Intenção do canal (1 frase): [COLE AQUI]
+Descrição-base atual: [COLE AQUI EXATAMENTE COMO ESTÁ]
+Copiado
+Check de qualidade
+O resultado ideal deve trazer:
+
+uma leitura resumida do que a descrição realmente comunica hoje
+o nível de clareza (alto, médio ou baixo)
+os principais pontos de confusão, excesso ou desalinhamento
+Sinal vermelho: se a IA começar a reescrever o texto para deixá-lo mais persuasivo, sugerir palavras-chave de SEO ou adicionar CTAs.
+
+Próximo passo
+Não edite tudo de uma vez.
+
+No seu Cockpit, registre apenas:
+
+o que está claro
+o que confunde
+o que deve ser mantido provisoriamente
+o que precisa ser ajustado depois
+Os ajustes finais na sua descrição serão feitos com consciência e no momento certo do módulo.
+
+# Prompt 3A.4 — Coerência Estrutural do Canal
+"Quando cada parte do canal diz uma coisa diferente, o público sente confusão antes mesmo de clicar em um vídeo. Coerência não exige perfeição. Exige que tudo aponte na mesma direção."
+
+Objetivo
+Auditar se os três pilares visíveis do seu canal estão alinhados:
+
+Nome
+Descrição
+Organização
+Este prompt detecta desalinhamentos silenciosos, como quando o nome aponta para um território, a descrição comunica outro e as playlists sugerem um terceiro.
+
+O objetivo aqui não é corrigir. É enxergar.
+
+O que preparar antes
+Tenha em mãos:
+
+Nome provisório: o nome atual do canal.
+Descrição-base: o texto funcional definido no passo anterior.
+Organização inicial: lista simples das suas playlists (existentes ou planejadas) e seções visíveis no canal.
+Não explique o contexto e não justifique suas escolhas para a IA. Avalie como um visitante externo faria.
+
+Prompt de instrução
+Você é um analista de coerência estrutural para canais no YouTube. Vou colar abaixo o nome do canal, a descrição-base e a organização inicial.
+
+Sua tarefa NÃO é sugerir melhorias criativas. Sua tarefa é avaliar se esses três elementos contam a mesma história.
+
+Analise:
+- Que história o nome do canal sugere
+- Que história a descrição reforça
+- Que história a organização (playlists e seções) comunica
+
+Depois, aponte:
+- Se existe alinhamento claro entre nome, descrição e organização
+- Onde há desalinhamento ou ruído de mensagem
+- Se algum elemento “promete” algo que os outros não sustentam
+- Se a estrutura ajuda ou atrapalha a compreensão do canal
+- Se um visitante novo entenderia rapidamente o que esperar
+
+Regras importantes:
+- Não reescreva textos
+- Não sugira nomes, playlists ou descrições novas
+- Não avalie SEO, crescimento ou algoritmo
+- Não proponha soluções
+- Apenas diagnóstico de coerência e alertas de desalinhamento
+
+Nome provisório do canal: [COLE AQUI]
+Descrição-base: [COLE AQUI]
+Organização inicial do canal:
+- Playlists existentes ou planejadas:
+  • [NOME DA PLAYLIST 1]
+  • [NOME DA PLAYLIST 2]
+- Seções visíveis no canal (se houver):
+  • [NOME DA SEÇÃO 1]
+  • [NOME DA SEÇÃO 2]
+Check de qualidade
+O resultado ideal deve trazer:
+
+uma leitura integrada da história que seu canal conta hoje
+a coerência geral (coerente, parcialmente coerente ou incoerente)
+os pontos específicos de ruído
+Atenção (Sinal Vermelho): se a IA começar a melhorar seus textos, inventar nomes de playlists ou dar dicas de SEO e algoritmo, o prompt falhou.
+
+Próximo passo
+Não tente consertar tudo agora.
+
+No seu Cockpit, registre:
+
+onde existe alinhamento forte
+onde há ruído
+o que precisará ser revisto depois
+O importante é ter clareza do que está desalinhado antes de avançar.
+
+# Checklist de Setup + Guia MGM
+Você acabou de fazer algo que 90% dos creators pulam: você criou base antes de postar.
+
+Este texto existe para transformar o seu setup em um sistema verificável. Não é estética. Não é performance. Não é crescimento. É clareza, estrutura e prontidão.
+
+Se você seguir isso, seu canal nasce como um ponto de partida consciente. E isso economiza semanas de retrabalho.
+
+Como usar em 7 minutos
+Abra o YouTube Studio em uma aba.
+Abra o Cockpit no Notion em outra aba.
+Passe pelo checklist e marque o que já está pronto.
+Tudo que ficar “meio confuso” vira ajuste pequeno, não reinvenção.
+Registre no Cockpit o que foi decidido e o que ficou para depois.
+Regra do bootcamp: se não registrou no Cockpit, você não consolidou.
+
+Passo 1 — Checklist Essencial de Setup
+O canal está funcional, explicável e organizável?
+
+Abaixo está o checklist em formato pronto para copiar e colar no Notion.
+
+Copie e cole no Cockpit, página: M3, Setup do Canal.
+
+# M3 | Checklist Essencial de Setup (Curso 1)
+
+## 1) Canal (base)
+- [ ] Canal criado no YouTube Studio
+- [ ] Nome provisório definido com intenção (não aleatório)
+- [ ] Descrição-base em 3 a 5 linhas (explica o canal sem enrolar)
+- [ ] Categoria macro do canal faz sentido (tema e território)
+- [ ] Idioma e localização conferidos
+
+## 2) Estrutura (navegação)
+- [ ] Pelo menos 3 playlists criadas OU planejadas com nomes provisórios
+- [ ] Seções do canal organizadas com lógica (ordem faz sentido)
+- [ ] Canal se explica mesmo sem vídeos publicados
+- [ ] Existe uma sequência inicial recomendável para o público (primeiro contato)
+
+## 3) Primeira impressão (coerência)
+- [ ] Nome, banner e descrição não se contradizem
+- [ ] Visual não promete algo que o canal não entrega
+- [ ] Não há excesso de texto ou elementos poluindo a leitura
+- [ ] O público entende "para quem é" em 10 segundos
+
+## 4) Registro (Cockpit)
+- [ ] Nome provisório registrado no Cockpit
+- [ ] Descrição-base registrada no Cockpit
+- [ ] Decisões feitas hoje registradas como "OK"
+- [ ] Decisões deixadas para depois registradas como "Provisório"
+- [ ] Próximo ajuste necessário escrito em 1 linha (ação clara)
+
+## 5) Checagem final rápida
+- [ ] Se alguém cair no canal hoje, entende o tema e a proposta
+- [ ] Eu consigo explicar meu canal em 1 frase
+- [ ] Eu sei o que não vou decidir ainda (e isso me deixa em paz)
+O que fazer se travar em algum item
+Se qualquer item acima gerar dúvida, não é problema técnico. É falta de clareza.
+
+Volte uma etapa, simplifique e registre no Cockpit como provisório.
+
+Passo 2 — Guia MGM
+Modelo Geral de Montagem do Canal
+
+Este guia é a lógica invisível do Curso 1. Ele te ajuda a entender por que a estrutura existe e como revisar depois sem pirar.
+
+MGM em 5 decisões
+Você constrói um canal bom seguindo 5 decisões em ordem.
+
+1) Decisão de território
+O canal existe sobre o quê, de forma simples?
+Uma frase. Sem explicar demais.
+Exemplo de template:
+
+“Este canal existe para ajudar [pessoa] a [resultado] através de [tema].”
+
+Registre no Cockpit: “Território em 1 frase”.
+
+2) Decisão de leitura rápida
+Quando alguém bate o olho, o que ela entende?
+Se ela não entende rápido, ela não fica.
+Checklist de leitura rápida:
+
+tema claro
+público claro
+promessa clara
+sem ruído de excesso
+[IMG] Print do canal mostrando nome + banner + descrição
+
+3) Decisão de navegação
+O canal tem uma ordem. Playlists são o seu “mapa de entrada”. Sem playlists, o público se perde e o algoritmo entende menos contexto.
+
+O mínimo aqui é:
+
+playlist de começo
+playlist de conteúdo principal
+playlist de apoio ou prova
+Registre no Cockpit: “Mapa de playlists provisório”.
+
+4) Decisão de coerência
+O que você fala e o que você mostra precisam combinar. Coerência não é ser bonito. É ser alinhado.
+
+Se você promete algo sério e o visual parece meme, dá ruído.
+Se você promete algo leve e o visual parece corporativo, dá ruído.
+[IMG] Exemplo de canal coerente e canal incoerente
+
+5) Decisão de registro
+Se não vira página no Cockpit, vira ansiedade na sua cabeça.
+
+Regra do registro:
+
+o que foi decidido hoje vira OK
+o que ficou indefinido vira Provisório
+o próximo passo vira Ação única
+Passo 3 — IA como copiloto nesta etapa
+Você não está usando IA para inventar canal. Você está usando IA para tirar ambiguidade.
+
+Use a IA nestes 3 momentos:
+
+Momento 1 — Antes da decisão
+
+“O que eu estou tentando decidir aqui?”
+Momento 2 — Depois do output
+
+“O que faz sentido manter?”
+“O que está genérico?”
+“O que não conversa com meu território?”
+Momento 3 — Registro
+
+“O que exatamente eu vou colar no Cockpit agora?”
+Isso evita o erro clássico: copiar resposta bonita e continuar confuso.
+
+Passo 4 — Erros comuns que travam iniciantes
+Leia isso para evitar o caminho longo.
+
+Escolher nome “criativo” demais e ninguém entender.
+Escrever descrição vazia porque “depois eu arrumo”.
+Não criar playlists e achar que isso é detalhe.
+Poluir o banner com informação demais.
+Não registrar nada no Cockpit e perder decisões no caminho.
+Se você evitar esses 5 erros, seu canal já nasce acima da média.
+
+Passo 5 — Quando voltar a este material
+Volte aqui quando:
+
+seu canal parecer confuso
+você sentir vontade de mudar tudo
+você for publicar algo importante
+você estiver crescendo e a base começar a pesar
+Este documento é seu ponto de retorno. Não é para usar uma vez só.
+
+Você não terminou o setup porque marcou caixas. Você terminou porque criou um ponto de partida consciente.
+
+Crescimento vem depois. Estrutura vem primeiro.
