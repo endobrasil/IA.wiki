@@ -3343,3 +3343,220 @@ Este documento é seu ponto de retorno. Não é para usar uma vez só.
 Você não terminou o setup porque marcou caixas. Você terminou porque criou um ponto de partida consciente.
 
 Crescimento vem depois. Estrutura vem primeiro.
+
+
+# Desafio
+
+Desafio Criativo — Setup IA Ready
+O que você vai fazer
+Neste desafio, você vai organizar e validar a base estrutural do seu canal.
+
+Você não vai:
+
+criar conteúdo novo
+pensar em performance ou crescimento
+refinar branding ou estética avançada
+O foco é uma estrutura mínima, clara e funcional.
+
+Resultado esperado
+Ao final do desafio, você terá:
+
+playlists iniciais pensadas como arquitetura, não como conteúdo
+organização do canal coerente para público e algoritmo
+decisões importantes registradas no Cockpit
+um canal pronto para evoluir, sem confusão nem improviso
+Este desafio marca a transição de:
+
+“canal criado” → “canal estruturado”
+
+Como o desafio funciona
+O desafio é dividido em etapas sequenciais, executadas como se a IA estivesse construindo junto com você.
+
+Cada etapa contém:
+
+uma instrução clara
+um prompt direto para uso no LLM
+uma ação prática obrigatória no Cockpit (Notion)
+um avanço consciente para o próximo passo
+Regras essenciais
+Use um único chat no LLM do início ao fim.
+Não troque de conversa no meio do desafio.
+Execute os passos na ordem.
+Registre tudo que for decisão no Cockpit.
+👉 A plataforma não executa por você. 👉 Ela organiza o percurso.
+
+Hora de seguir o fluxo.
+Passo 1/4 — Preparar o contexto de setup estrutural
+O que este passo faz
+Antes de qualquer estrutura, precisamos alinhar o campo.
+
+Este passo não é sobre decidir nada. É sobre deixar claro para a IA e para você mesmo o que este momento é e o que ele não é. Pense nisso como sentar à mesa antes de começar a montar. Nada ainda está sendo construído. Estamos organizando o espaço.
+
+Objetivo
+Informar ao LLM que este chat será usado exclusivamente para estruturar o canal.
+Evitar ideias de vídeos, crescimento, SEO avançado e refinamento de branding.
+Preparar o campo de trabalho correto para o restante do desafio.
+Instrução
+Abra um único chat no LLM de sua preferência (ChatGPT, Gemini, Copilot ou Claude).
+Use esse mesmo chat até o final do desafio.
+Copie e cole o prompt abaixo.
+Prompt — Contexto de Setup Estrutural do Canal
+text
+Copiar
+Este chat será usado exclusivamente para estruturar a base do meu canal no YouTube.
+Não gere ideias de vídeos.
+Não sugira crescimento, SEO avançado ou performance.
+Não refine branding ou estética.
+Considere que já:
+- Criei o canal no YouTube Studio
+- Defini nome provisório e descrição-base
+- Quero estruturar o canal como sistema
+
+Seu papel é me ajudar a:
+- Organizar a estrutura inicial
+- Validar clareza e coerência
+- Evitar improviso estrutural
+
+Ao final, responda apenas:
+"Contexto de setup registrado. Pronto para o próximo passo."
+Depois de executar
+Volte para a plataforma.
+Clique em PRÓXIMO.
+Sem contexto, toda estrutura vira bagunça.
+
+Bom progresso. Continue.
+Passo 2/4 — Definir a espinha dorsal de playlists
+Por que este passo importa
+Agora que o canal existe, a pergunta deixa de ser “o que eu vou postar” e passa a ser “como alguém entende este canal ao entrar nele”.
+
+Neste passo, vamos desenhar essa estrutura juntos, mesmo que ainda não exista conteúdo nenhum. Sempre continue a executar seus prompts no mesmo chat, afinal, ele ja está sendo treinado.
+
+O que você vai fazer neste passo
+
+Você vai desenhar as playlists iniciais como estrutura, não como lista de vídeos.
+
+Mesmo que o canal ainda não tenha conteúdo, as playlists ajudam a explicar o canal.
+
+Prompt — Espinha Dorsal de Playlists
+text
+Copiar
+Quero que você atue como um arquiteto de canais no YouTube.
+Com base no nome e na descrição-base do meu canal,
+avalie e sugira uma estrutura inicial de playlists
+pensando em:
+- Navegação humana
+- Clareza do tema do canal
+- Organização como sistema
+
+Não crie títulos de vídeos.
+Não pense em SEO avançado.
+Não assuma que já existem conteúdos.
+
+Para cada playlist sugerida, traga:
+- Nome provisório
+- Função estratégica (por que ela existe)
+- O que claramente pertence a ela
+- O que não pertence
+
+Se algo estiver confuso, aponte.
+Ação no Cockpit
+Acesse:
+text
+Copiar
+Cockpit → Estrutura do Canal
+Registre playlists provisórias.
+Registre a função de cada playlist.
+Anote observações importantes.
+Próximo passo
+Clique em PRÓXIMO.
+Você está acompanhando bem. Siga.
+Passo 3/4 — Leitura de primeira impressão (10 segundos)
+Por que este passo é importante
+Este é um dos passos mais reveladores do desafio. Aqui você não cria nada. Você observa.
+
+Vamos simular o olhar de alguém que não te conhece, não tem contexto e não quer pensar muito. O objetivo não é agradar. É entender o que está claro e o que está confuso.
+
+O que você vai fazer
+Simular a visão de alguém que entra no seu canal pela primeira vez.
+Avaliar clareza percebida, não estética.
+Identificar dúvidas e desconexões.
+Prompt — Leitura de Primeira Impressão
+text
+Copiar
+Simule a percepção de alguém que entra no meu canal pela primeira vez
+e fica apenas 10 segundos olhando:
+- Nome do canal
+- Descrição-base
+- Playlists iniciais
+
+Responda:
+1) O que fica claro imediatamente?
+2) O que gera dúvida ou confusão?
+3) O que parece desconectado ou redundante?
+4) O que não conversa entre si?
+
+Não avalie estética.
+Não sugira melhorias criativas.
+Apenas leitura de clareza.
+Ação no Cockpit
+Registre pontos claros.
+Registre pontos confusos.
+Registre ajustes estruturais simples (se houver).
+Próximo passo
+Clique em PRÓXIMO.
+Tudo certo até aqui. Continue.
+Passo 4/4 — O que registrar agora e o que fica provisório
+Por que este passo importa
+Nem tudo precisa ser decidido agora. Mas tudo precisa ser conscientemente decidido ou conscientemente adiado.
+
+Este passo existe para te proteger de dois extremos comuns:
+
+registrar tudo sem critério
+deixar tudo solto
+Aqui a gente fecha o desafio com maturidade, não com pressa.
+
+O que você vai fazer
+Decidir o que vira decisão registrada no Cockpit.
+Decidir o que pode ficar provisório.
+Decidir o que não deve ser decidido neste momento.
+Prompt — Registro vs. Provisório
+text
+Copiar
+Com base no que foi definido até agora,
+me ajude a separar:
+1) O que deve ser registrado como decisão no Cockpit
+2) O que pode ficar provisório sem problema
+3) O que não deve ser decidido neste momento
+
+Explique o porquê de cada ponto.
+
+Não sugira expansão.
+Não antecipe próximos módulos.
+Ação final no Cockpit
+Registre decisões consolidadas.
+Registre pontos provisórios.
+Registre itens conscientemente adiados.
+Fechamento
+Este passo define o que está pronto e o que pode esperar.
+Feche o desafio sabendo o que foi decidido com critério.
+Avance com clareza, não com pressa.
+Bom. Dá para seguir.
+Encerramento do Desafio
+O que foi conquistado
+Você não terminou este desafio porque “organizou playlists”.
+
+Você terminou porque:
+
+seu canal passou a se explicar
+suas decisões deixaram de ficar só na cabeça
+a base está pronta para crescer sem quebrar
+Esse material não precisa estar perfeito. Ele precisa estar claro, utilizável e consciente.
+
+Último passo
+Copie o link público do seu Cockpit (Notion).
+Cole no campo de entrega da plataforma.
+Clique em FINALIZAR.
+Fechamento
+Você não criou um canal completo. Você criou uma base inteligente para evoluir.
+
+Seguimos.
