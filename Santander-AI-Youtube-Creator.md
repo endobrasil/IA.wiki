@@ -3344,6 +3344,17 @@ Você não terminou o setup porque marcou caixas. Você terminou porque criou um
 
 Crescimento vem depois. Estrutura vem primeiro.
 
+Nome provisório do canal: Prof. André Wendel | Gerenciamento de Startups
+Descrição-base: Gerenciamento de startups sem complicação. Conteúdo didático, metodologias de mercado e o passo a passo para transformar ideias em negócios estruturados e gerenciáveis.
+Organização inicial do canal:
+- Playlists existentes ou planejadas:
+  • ECOSSISTEMAS DE INOVAÇÃO E EMPREENDEDORISMO
+  • TÉCNICAS CRIATIVAS
+  • NECESSIDADES E DORES DOS CLIENTES
+  • AMBIENTE DE MERCADO E CONCORRENTES
+  • ANÁLISE SWOT E DO NEGÓCIO
+  • PERFIL DO CLIENTE E PERSONAS
+
 
 # Desafio
 
